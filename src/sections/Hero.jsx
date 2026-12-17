@@ -200,9 +200,9 @@ export default function Hero() {
             </p>
 
             <div className="hero-actions">
-              <a href="#work" className="primary-btn">
+              <Link to="/work" className="primary-btn">
                 Explore our work <span>&#8599;</span>
-              </a>
+              </Link>
 
               <Link to="/contact" className="secondary-btn">
                 Start a project

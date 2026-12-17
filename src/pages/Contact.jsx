@@ -44,7 +44,7 @@ export default function Contact() {
     const message = formData.get("message")?.trim();
 
     const whatsappMessage = [
-      "Hello JVS Studio 👋",
+      "Hello JVS Studio!",
       "",
       "I want to discuss a website project.",
       "",
@@ -76,7 +76,7 @@ export default function Contact() {
         </div>
 
         <div className="inner-hero-content">
-          <p className="inner-kicker">JVS STUDIO — LET&apos;S TALK</p>
+            <p className="inner-kicker">JVS STUDIO - LET&apos;S TALK</p>
 
           <h1>
             Have a project
@@ -158,10 +158,10 @@ export default function Contact() {
                 <option value="" disabled>
                   Select your budget
                 </option>
-                <option value="8000-15000">₹8,000 – ₹15,000</option>
-                <option value="15000-25000">₹15,000 – ₹25,000</option>
-                <option value="25000-50000">₹25,000 – ₹50,000</option>
-                <option value="50000+">₹50,000+</option>
+                <option value="8000-15000">&#8377;8,000 - &#8377;15,000</option>
+                <option value="15000-25000">&#8377;15,000 - &#8377;25,000</option>
+                <option value="25000-50000">&#8377;25,000 - &#8377;50,000</option>
+                <option value="50000+">&#8377;50,000+</option>
               </select>
             </label>
 
@@ -176,7 +176,7 @@ export default function Contact() {
             </label>
 
             <button type="submit" className="contact-submit">
-              {submitted ? "ENQUIRY READY ✓" : "SEND ENQUIRY ↗"}
+              {submitted ? "ENQUIRY READY" : "SEND ENQUIRY"}
             </button>
           </form>
         </div>
@@ -206,7 +206,7 @@ export default function Contact() {
               >
                 <span>{option.label}</span>
                 <strong>{option.value}</strong>
-                <span>↗</span>
+                <span>&#8599;</span>
               </a>
             ))}
           </div>
@@ -214,7 +214,7 @@ export default function Contact() {
       </section>
 
       <section className="contact-bottom">
-        <p>JVS STUDIO — NAGPUR / INDIA</p>
+        <p>JVS STUDIO - NAGPUR / INDIA</p>
 
         <h2>
           Your next website

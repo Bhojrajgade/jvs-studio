@@ -12,11 +12,12 @@ const projects = [
     status: "CLIENT PROJECT",
     url: "https://shree-photo-studio-1.onrender.com",
     action: "View live website",
+    caseStudy: "/work/shree-photo-studio",
   },
   {
     number: "02",
     category: "BUSINESS / CORPORATE",
-    title: "Y.G. LAKHANI",
+    title: "NORTHLINE",
     description:
       "A modern business experience focused on clear communication, strong branding, and professional presentation.",
     status: "UPCOMING",
@@ -42,7 +43,7 @@ export default function Work() {
           </div>
 
           <div className="inner-hero-content">
-            <p className="inner-kicker">JVS STUDIO — PROJECTS</p>
+            <p className="inner-kicker">JVS STUDIO â€” PROJECTS</p>
 
             <h1>
               Work that
@@ -75,14 +76,33 @@ export default function Work() {
                     </div>
 
                     <span>
-                      jvs.studio / {project.title.toLowerCase()}
+                      {project.url
+                        ? "shree-photo-studio-1.onrender.com"
+                        : `jvs.studio / ${project.title.toLowerCase()}`}
                     </span>
+
+                    {project.url && (
+                      <span className="work-browser-live-label">
+                        LIVE PREVIEW
+                      </span>
+                    )}
                   </div>
 
-                  <div className="work-browser-screen">
-                    <span>{project.category}</span>
-                    <strong>{project.title}</strong>
-                  </div>
+                  {project.url ? (
+                    <div className="work-browser-live">
+                      <iframe
+                        src={project.url}
+                        title={`${project.title} live website preview`}
+                        loading="lazy"
+                      />
+                      <div className="work-browser-live-overlay" />
+                    </div>
+                  ) : (
+                    <div className="work-browser-screen">
+                      <span>{project.category}</span>
+                      <strong>{project.title}</strong>
+                    </div>
+                  )}
                 </div>
               </div>
 
@@ -92,22 +112,28 @@ export default function Work() {
                 <p>{project.description}</p>
 
                 <div className="work-project-actions">
+                  {project.caseStudy && (
+                    <Link to={project.caseStudy}>
+                      View case study <span>&#8599;</span>
+                    </Link>
+                  )}
+
                   {project.url ? (
                     <a
                       href={project.url}
                       target="_blank"
                       rel="noreferrer"
                     >
-                      {project.action} <span>↗</span>
+                      {project.action} <span>&#8599;</span>
                     </a>
                   ) : (
                     <button type="button" disabled>
-                      Coming soon <span>↗</span>
+                      Coming soon <span>&#8599;</span>
                     </button>
                   )}
 
                   <Link to="/contact">
-                    Build something similar <span>↗</span>
+                    Build something similar <span>&#8599;</span>
                   </Link>
                 </div>
               </div>
@@ -124,7 +150,7 @@ export default function Work() {
           </h2>
 
           <Link to="/contact">
-            Start a project <span>↗</span>
+            Start a project <span>&#8599;</span>
           </Link>
         </section>
       </PageReveal>

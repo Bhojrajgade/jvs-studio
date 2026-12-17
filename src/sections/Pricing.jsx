@@ -13,7 +13,7 @@ const plans = [
     description:
       "For businesses that need a clean, professional presence online.",
     features: [
-      "Single-page website",
+      "Professional website design",
       "Responsive design",
       "WhatsApp / enquiry CTA",
       "Basic SEO setup",
@@ -227,7 +227,7 @@ export default function Pricing() {
         </p>
 
         <Link to="/contact">
-          Let's talk <span>↗</span>
+          Let's talk <span>â†—</span>
         </Link>
       </div>
 

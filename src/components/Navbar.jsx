@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
+import jvsLogo from "../assets/jvs-logo.png";
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -11,7 +12,11 @@ export default function Navbar() {
   return (
     <header className={`navbar ${menuOpen ? "menu-open" : ""}`}>
       <Link to="/" className="brand" onClick={closeMenu}>
-        JVS<span>®</span>
+        <img
+          src={jvsLogo}
+          alt="JVS Studio"
+          className="brand-logo"
+        />
       </Link>
 
       <nav className="nav-links">
@@ -21,7 +26,7 @@ export default function Navbar() {
       </nav>
 
       <Link to="/contact" className="nav-cta">
-        Start a project <span>↗</span>
+        Start a project <span>&#8599;</span>
       </Link>
 
       <button
@@ -50,7 +55,7 @@ export default function Navbar() {
           </Link>
 
           <Link to="/contact" onClick={closeMenu}>
-            Start a project <span>↗</span>
+            Start a project <span>&#8599;</span>
           </Link>
         </nav>
       </div>

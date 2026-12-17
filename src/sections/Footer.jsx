@@ -1,4 +1,4 @@
-﻿import { useLayoutEffect, useRef } from "react";
+import { useLayoutEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -68,10 +68,10 @@ export default function Footer() {
         <div className="footer-links">
           <div>
             <span>EXPLORE</span>
-            <a href="#work">Work</a>
-            <a href="#process">Process</a>
-            <a href="#designs">Designs</a>
-            <a href="#pricing">Pricing</a>
+            <a href="/work">Work</a>
+            <a href="/#process">Process</a>
+            <a href="/designs">Designs</a>
+            <a href="/#pricing">Pricing</a>
           </div>
 
           <div>
