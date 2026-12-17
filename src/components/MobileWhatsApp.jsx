@@ -1,14 +1,27 @@
-export default function MobileWhatsApp() {
+﻿export default function MobileWhatsApp() {
   return (
-    <a
-      className="mobile-whatsapp"
-      href="https://wa.me/917666780728"
-      target="_blank"
-      rel="noreferrer"
-      aria-label="Chat with JVS Studio on WhatsApp"
-    >
-      <span>WhatsApp</span>
-      <strong>↗</strong>
-    </a>
+    <>
+      <a
+        className="mobile-whatsapp"
+        href="https://wa.me/917666780728"
+        target="_blank"
+        rel="noreferrer"
+        aria-label="Chat on WhatsApp"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20.5 3.5A11.7 11.7 0 0 0 12.1 0C5.7 0 .5 5.2.5 11.6c0 2 .5 3.9 1.5 5.6L.4 23.9l6.9-1.6c1.5.8 3.1 1.2 4.8 1.2h.1c6.4 0 11.6-5.2 11.6-11.6 0-3.1-1.2-6.1-3.3-8.4Zm-8.4 18.1h-.1c-1.5 0-3-.4-4.3-1.1l-.3-.2-4.1 1 1.1-4-.2-.3a9.5 9.5 0 0 1-1.5-5.1C2.7 6.6 7 2.3 12.2 2.3c2.5 0 4.9 1 6.7 2.8a9.4 9.4 0 0 1 2.8 6.7c0 5.2-4.3 9.5-9.6 9.8Zm5.2-7.1c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-2.1-1-3.4-1.8-4.7-4.1-.4-.7.4-.7 1.1-2.3.1-.2.1-.4 0-.6-.1-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.2.8.4 1.5.6 2 .8.8.3 1.6.2 2.2.1.7-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3Z" />
+        </svg>
+      </a>
+
+      <a
+        className="mobile-phone"
+        href="tel:+917666780728"
+        aria-label="Call JVS Studio"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6.6 2.7 8.9 2c.6-.2 1.2.1 1.5.7l1.2 2.8c.2.5.1 1-.3 1.4L9.9 8.3c.9 1.9 2.4 3.4 4.3 4.3l1.4-1.4c.4-.4.9-.5 1.4-.3l2.8 1.2c.6.3.9.9.7 1.5l-.7 2.3c-.2.7-.9 1.1-1.6 1.1C10.5 17 7 13.5 5 5.9c-.1-.7.3-1.4 1-1.6Z" />
+        </svg>
+      </a>
+    </>
   );
 }

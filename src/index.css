@@ -7211,3 +7211,768 @@ button {
     transition: none;
   }
 }
+/* JVS FLOATING WHATSAPP ICON */
+.mobile-whatsapp {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 80;
+  width: 54px;
+  height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 50%;
+  background: #25d366;
+  color: #fff;
+  text-decoration: none;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.35);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.mobile-whatsapp svg {
+  width: 28px;
+  height: 28px;
+  fill: currentColor;
+}
+
+.mobile-whatsapp:hover {
+  transform: translateY(-4px) scale(1.04);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.45);
+}
+
+@media (max-width: 700px) {
+  .mobile-whatsapp {
+    right: 16px;
+    bottom: 16px;
+    width: 50px;
+    height: 50px;
+  }
+
+  .mobile-whatsapp svg {
+    width: 26px;
+    height: 26px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mobile-whatsapp {
+    transition: none;
+  }
+}
+/* JVS FLOATING WHATSAPP + NUMBER */
+.mobile-whatsapp {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 80;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 16px 0 13px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
+  background: #25d366;
+  color: #fff;
+  text-decoration: none;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.35);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.mobile-whatsapp svg {
+  width: 27px;
+  height: 27px;
+  flex-shrink: 0;
+  fill: currentColor;
+}
+
+.mobile-whatsapp span {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.mobile-whatsapp:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.45);
+}
+
+@media (max-width: 700px) {
+  .mobile-whatsapp {
+    right: 16px;
+    bottom: 16px;
+    height: 48px;
+    padding: 0 14px 0 11px;
+  }
+
+  .mobile-whatsapp svg {
+    width: 25px;
+    height: 25px;
+  }
+
+  .mobile-whatsapp span {
+    font-size: 11px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mobile-whatsapp {
+    transition: none;
+  }
+}
+/* JVS FLOATING CONTACT ICONS */
+.mobile-whatsapp,
+.mobile-phone {
+  position: fixed;
+  bottom: 24px;
+  z-index: 80;
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: #fff;
+  text-decoration: none;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.35);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.mobile-whatsapp {
+  right: 88px;
+  background: #25d366;
+}
+
+.mobile-phone {
+  right: 24px;
+  background: #111;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.mobile-whatsapp svg,
+.mobile-phone svg {
+  width: 27px;
+  height: 27px;
+  fill: currentColor;
+}
+
+.mobile-whatsapp:hover,
+.mobile-phone:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.45);
+}
+
+@media (max-width: 700px) {
+  .mobile-whatsapp,
+  .mobile-phone {
+    bottom: 16px;
+    width: 48px;
+    height: 48px;
+  }
+
+  .mobile-whatsapp {
+    right: 76px;
+  }
+
+  .mobile-phone {
+    right: 16px;
+  }
+
+  .mobile-whatsapp svg,
+  .mobile-phone svg {
+    width: 25px;
+    height: 25px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mobile-whatsapp,
+  .mobile-phone {
+    transition: none;
+  }
+}
+/* JVS CONTACT ICONS — VERTICAL */
+.mobile-whatsapp,
+.mobile-phone {
+  position: fixed;
+  right: 20px;
+  z-index: 80;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: #fff;
+  text-decoration: none;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.mobile-whatsapp {
+  bottom: 76px;
+  background: #25d366;
+}
+
+.mobile-phone {
+  bottom: 20px;
+  background: #111;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.mobile-whatsapp svg,
+.mobile-phone svg {
+  width: 21px;
+  height: 21px;
+  fill: currentColor;
+}
+
+.mobile-whatsapp:hover,
+.mobile-phone:hover {
+  transform: translateY(-3px);
+}
+
+@media (max-width: 700px) {
+  .mobile-whatsapp,
+  .mobile-phone {
+    right: 14px;
+    width: 42px;
+    height: 42px;
+  }
+
+  .mobile-whatsapp {
+    bottom: 66px;
+  }
+
+  .mobile-phone {
+    bottom: 14px;
+  }
+
+  .mobile-whatsapp svg,
+  .mobile-phone svg {
+    width: 20px;
+    height: 20px;
+  }
+}
+/* JVS CONTACT ICONS — PERFECT CIRCLES */
+.mobile-whatsapp,
+.mobile-phone {
+  box-sizing: border-box;
+  width: 44px !important;
+  height: 44px !important;
+  min-width: 44px;
+  min-height: 44px;
+  aspect-ratio: 1 / 1;
+  padding: 0 !important;
+  margin: 0;
+  border-radius: 50% !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.mobile-whatsapp {
+  right: 20px !important;
+  bottom: 76px !important;
+}
+
+.mobile-phone {
+  right: 20px !important;
+  bottom: 20px !important;
+}
+
+.mobile-whatsapp svg,
+.mobile-phone svg {
+  display: block;
+  width: 20px !important;
+  height: 20px !important;
+  margin: 0;
+  padding: 0;
+  flex-shrink: 0;
+}
+
+@media (max-width: 700px) {
+  .mobile-whatsapp,
+  .mobile-phone {
+    width: 40px !important;
+    height: 40px !important;
+    min-width: 40px;
+    min-height: 40px;
+  }
+
+  .mobile-whatsapp {
+    right: 14px !important;
+    bottom: 64px !important;
+  }
+
+  .mobile-phone {
+    right: 14px !important;
+    bottom: 14px !important;
+  }
+
+  .mobile-whatsapp svg,
+  .mobile-phone svg {
+    width: 18px !important;
+    height: 18px !important;
+  }
+}
+
+/* JVS HERO POLISH 01 - PREMIUM BROWSER DEPTH */
+.hero-visual .browser { box-shadow: 0 55px 120px rgba(0,0,0,.62), 0 18px 45px rgba(0,0,0,.32), 0 0 90px rgba(217,255,74,.06); }
+.hero-visual .browser-bar { background: rgba(10,10,10,.92); border-bottom: 1px solid rgba(255,255,255,.08); }
+.hero-visual .website-preview { box-shadow: inset 0 0 0 1px rgba(255,255,255,.025); }
+.hero-visual .floating-card { backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); box-shadow: 0 18px 45px rgba(0,0,0,.35); }
+
+
+/* JVS HERO POLISH 02 - EDITORIAL TYPE */
+@media (min-width: 901px) { .hero h1 { letter-spacing: -0.095em; font-weight: 800; } .hero h1 span { color: rgba(245,243,238,.30); } .hero-description { letter-spacing: -.01em; } }
+
+
+/* JVS STUDIO - FULL SITE POLISH 01 */
+
+.inner-page { background: #070707; }
+.inner-hero { padding-bottom: 72px; }
+.inner-hero h1 { text-wrap: balance; }
+.inner-hero-content > p:last-child { max-width: 620px; }
+.work-project, .design-card { transition: transform .45s cubic-bezier(.2,.8,.2,1), border-color .45s ease, box-shadow .45s ease; }
+.work-project:hover, .design-card:hover { transform: translateY(-6px); }
+.work-project-visual, .design-preview { overflow: hidden; }
+.work-project-visual img, .design-preview img { transition: transform .7s cubic-bezier(.2,.8,.2,1); }
+.work-project:hover .work-project-visual img, .design-card:hover .design-preview img { transform: scale(1.025); }
+.work-project-info h2, .design-card-info h2, .studio-statement h2, .studio-section-heading h2, .contact-bottom h2 { text-wrap: balance; }
+.studio-process-item, .studio-principle { transition: transform .35s ease, border-color .35s ease, background .35s ease; }
+.studio-process-item:hover, .studio-principle:hover { transform: translateX(4px); }
+.contact-form input, .contact-form select, .contact-form textarea { transition: border-color .3s ease, background .3s ease, box-shadow .3s ease; }
+.contact-form input:focus, .contact-form select:focus, .contact-form textarea:focus { outline: none; border-color: rgba(217,255,74,.55); box-shadow: 0 0 0 3px rgba(217,255,74,.07); }
+.contact-options a { transition: transform .35s cubic-bezier(.2,.8,.2,1), border-color .35s ease, background .35s ease; }
+.contact-options a:hover { transform: translateX(5px); }
+.inner-page-cta { overflow: hidden; }
+.inner-page-cta h2 { text-wrap: balance; }
+.navbar a, .footer a, .inner-page a { -webkit-tap-highlight-color: transparent; }
+.navbar a:focus-visible, .inner-page a:focus-visible, .contact-form input:focus-visible, .contact-form select:focus-visible, .contact-form textarea:focus-visible, .contact-submit:focus-visible { outline: 2px solid rgba(217,255,74,.8); outline-offset: 4px; }
+@media (max-width: 900px) { .inner-hero { padding-bottom: 48px; } .inner-hero-content > p:last-child { max-width: 100%; } .work-project:hover, .design-card:hover { transform: translateY(-3px); } .studio-process-item:hover, .studio-principle:hover, .contact-options a:hover { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .work-project, .design-card, .studio-process-item, .studio-principle, .contact-options a, .contact-form input, .contact-form select, .contact-form textarea { transition: none !important; } .work-project:hover, .design-card:hover, .studio-process-item:hover, .studio-principle:hover, .contact-options a:hover { transform: none !important; } }
+
+
+/* JVS STUDIO - PREMIUM CONVERSION POLISH 02 */
+
+.navbar .nav-cta { transition: transform .35s cubic-bezier(.2,.8,.2,1), background .35s ease, box-shadow .35s ease; }
+.navbar .nav-cta:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(0,0,0,.22); }
+.navbar .nav-cta span { display: inline-block; transition: transform .35s cubic-bezier(.2,.8,.2,1); }
+.navbar .nav-cta:hover span { transform: translate(3px,-3px); }
+.work-project-info h2, .design-card-info h2 { letter-spacing: -.045em; }
+.work-project-actions a, .design-card-actions a { transition: transform .3s cubic-bezier(.2,.8,.2,1), background .3s ease, border-color .3s ease; }
+.work-project-actions a:hover, .design-card-actions a:hover { transform: translateY(-3px); }
+.design-price { letter-spacing: -.035em; }
+.design-features span { transition: border-color .3s ease, background .3s ease; }
+.design-card:hover .design-features span { border-color: rgba(217,255,74,.18); background: rgba(217,255,74,.025); }
+.pricing-grid > * { transition: transform .4s cubic-bezier(.2,.8,.2,1), border-color .4s ease, box-shadow .4s ease; }
+.pricing-grid > *:hover { transform: translateY(-5px); }
+.pricing-note a { transition: color .25s ease, opacity .25s ease; }
+.pricing-note a:hover { opacity: .72; }
+.cta-button { box-shadow: 0 16px 45px rgba(0,0,0,.22); transition: transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s ease; }
+.cta-button:hover { transform: translateY(-4px); box-shadow: 0 22px 55px rgba(0,0,0,.3); }
+.contact-submit { box-shadow: 0 14px 35px rgba(0,0,0,.2); transition: transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s ease, background .35s ease; }
+.contact-submit:hover { transform: translateY(-3px); box-shadow: 0 20px 45px rgba(0,0,0,.28); }
+.contact-bottom h2 span { transition: color .3s ease; }
+.contact-bottom:hover h2 span { color: rgba(217,255,74,.72); }
+@media (max-width: 900px) { .pricing-grid > *:hover { transform: none; } .navbar .nav-cta:hover { transform: none; box-shadow: none; } .cta-button:hover, .contact-submit:hover { transform: translateY(-2px); } }
+@media (prefers-reduced-motion: reduce) { .navbar .nav-cta, .navbar .nav-cta span, .work-project-actions a, .design-card-actions a, .design-features span, .pricing-grid > *, .pricing-note a, .cta-button, .contact-submit, .contact-bottom h2 span { transition: none !important; } }
+
+
+/* JVS STUDIO - PRODUCTION POLISH 03 */
+
+.inner-page h1, .inner-page h2, .inner-page h3 { text-wrap: balance; }
+.inner-page p { text-wrap: pretty; }
+.section-label, .inner-kicker, .pricing-label, .cta-label { letter-spacing: .16em; }
+.work-heading h2, .pricing-heading h2, .cta-main h2 { letter-spacing: -.055em; }
+.footer-middle h2 { letter-spacing: -.05em; }
+.footer-mail { transition: opacity .3s ease, transform .3s cubic-bezier(.2,.8,.2,1); }
+.footer-mail:hover { transform: translateX(4px); }
+.footer-links a { transition: color .25s ease, opacity .25s ease, transform .25s ease; }
+.footer-links a:hover { transform: translateX(3px); }
+.footer-logo { transition: opacity .3s ease, transform .3s cubic-bezier(.2,.8,.2,1); }
+.footer-brand:hover .footer-logo { transform: translateY(-2px); }
+.inner-page-cta a { transition: transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s ease; }
+.inner-page-cta a:hover { transform: translateY(-3px); box-shadow: 0 16px 40px rgba(0,0,0,.24); }
+@media (max-width: 900px) { .inner-page { overflow-x: hidden; } .inner-hero h1 { letter-spacing: -.06em; } .work-heading h2, .pricing-heading h2, .cta-main h2 { letter-spacing: -.045em; } .footer-middle h2 { letter-spacing: -.04em; } .inner-page-cta a:hover, .footer-mail:hover, .footer-links a:hover { transform: none; } }
+@media (max-width: 600px) { .inner-hero { padding-top: 118px; } .inner-hero h1 { line-height: .9; } .work-project-info h2, .design-card-info h2 { letter-spacing: -.035em; } .contact-bottom h2 { letter-spacing: -.04em; } }
+@media (prefers-reduced-motion: reduce) { .footer-mail, .footer-links a, .footer-logo, .inner-page-cta a { transition: none !important; } }
+
+
+/* JVS FINAL PAGE END */
+html, body, #root { margin: 0; padding: 0; }
+.footer { margin-bottom: 0 !important; }
+.footer::after { display: none !important; }
+
+/* JVS STUDIO - SHREE PHOTO STUDIO CASE STUDY */
+
+.case-study-page {
+  overflow: hidden;
+}
+
+.case-study-hero {
+  padding-bottom: 96px;
+}
+
+.case-study-hero .inner-hero-content {
+  max-width: 1050px;
+}
+
+.case-study-hero h1 {
+  max-width: 950px;
+}
+
+.case-study-hero h1 span {
+  display: block;
+}
+
+.case-study-overview {
+  border-top: 1px solid rgba(255,255,255,.1);
+  border-bottom: 1px solid rgba(255,255,255,.1);
+  padding: 34px 0;
+}
+
+.case-study-overview-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.case-study-overview-grid div {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.case-study-overview-grid span,
+.case-study-section-label span,
+.case-study-showcase-header span {
+  font-size: 10px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: rgba(245,243,238,.45);
+}
+
+.case-study-overview-grid strong {
+  font-size: 14px;
+  font-weight: 500;
+  color: rgba(245,243,238,.9);
+}
+
+.case-study-section {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: 70px;
+  padding: 150px 0;
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+
+.case-study-section-label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.case-study-section-label span:first-child {
+  color: rgba(245,243,238,.8);
+}
+
+.case-study-section-content {
+  max-width: 900px;
+}
+
+.case-study-section-content h2,
+.case-study-result-content h2 {
+  margin: 0 0 30px;
+  font-size: clamp(42px, 5vw, 78px);
+  line-height: .98;
+  letter-spacing: -.055em;
+  font-weight: 700;
+  text-wrap: balance;
+}
+
+.case-study-section-content h2 span,
+.case-study-result-content h2 span {
+  display: block;
+  color: rgba(245,243,238,.3);
+}
+
+.case-study-section-content p,
+.case-study-result-content p {
+  max-width: 650px;
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.75;
+  color: rgba(245,243,238,.58);
+  text-wrap: pretty;
+}
+
+.case-study-showcase {
+  padding: 110px 0 150px;
+}
+
+.case-study-showcase-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.case-study-browser {
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,.12);
+  background: #0b0b0b;
+  box-shadow: 0 45px 100px rgba(0,0,0,.45);
+}
+
+.case-study-browser-bar {
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 0 18px;
+  border-bottom: 1px solid rgba(255,255,255,.08);
+  background: rgba(10,10,10,.96);
+}
+
+.case-study-browser-bar > span {
+  font-size: 11px;
+  color: rgba(245,243,238,.35);
+  letter-spacing: .04em;
+}
+
+.case-study-browser-dots {
+  display: flex;
+  gap: 6px;
+}
+
+.case-study-browser-dots i {
+  width: 7px;
+  height: 7px;
+  display: block;
+  border-radius: 50%;
+  background: rgba(255,255,255,.22);
+}
+
+.case-study-browser-screen {
+  min-height: 560px;
+  display: flex;
+  align-items: flex-end;
+  padding: clamp(35px, 6vw, 80px);
+  background:
+    radial-gradient(circle at 75% 20%, rgba(217,255,74,.08), transparent 30%),
+    linear-gradient(135deg, #151515 0%, #080808 55%, #111 100%);
+}
+
+.case-study-browser-screen > div {
+  max-width: 760px;
+}
+
+.case-study-browser-screen span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 11px;
+  letter-spacing: .18em;
+  color: rgba(245,243,238,.45);
+}
+
+.case-study-browser-screen strong {
+  display: block;
+  max-width: 720px;
+  font-size: clamp(42px, 7vw, 96px);
+  line-height: .92;
+  letter-spacing: -.065em;
+  font-weight: 700;
+}
+
+.case-study-browser-screen p {
+  margin: 24px 0 0;
+  font-size: 11px;
+  letter-spacing: .16em;
+  color: rgba(245,243,238,.42);
+}
+
+.case-study-features {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: 70px;
+  padding: 150px 0;
+  border-top: 1px solid rgba(255,255,255,.08);
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+
+.case-study-feature-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  background: rgba(255,255,255,.08);
+  border: 1px solid rgba(255,255,255,.08);
+}
+
+.case-study-feature-list article {
+  min-height: 260px;
+  padding: 34px;
+  background: #080808;
+}
+
+.case-study-feature-list article > span {
+  font-size: 11px;
+  color: rgba(245,243,238,.35);
+}
+
+.case-study-feature-list h3 {
+  margin: 55px 0 14px;
+  font-size: 23px;
+  letter-spacing: -.03em;
+}
+
+.case-study-feature-list p {
+  margin: 0;
+  max-width: 340px;
+  color: rgba(245,243,238,.5);
+  line-height: 1.65;
+  font-size: 14px;
+}
+
+.case-study-result {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: 70px;
+  padding: 150px 0;
+}
+
+.case-study-result-content {
+  max-width: 950px;
+}
+
+.case-study-result-content a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 40px;
+  padding: 15px 21px;
+  border: 1px solid rgba(255,255,255,.14);
+  color: #f5f3ee;
+  text-decoration: none;
+  transition: transform .3s ease, border-color .3s ease, background .3s ease;
+}
+
+.case-study-result-content a:hover {
+  transform: translateY(-3px);
+  border-color: rgba(217,255,74,.35);
+  background: rgba(217,255,74,.04);
+}
+
+.case-study-result-content a span {
+  transition: transform .3s ease;
+}
+
+.case-study-result-content a:hover span {
+  transform: translate(3px,-3px);
+}
+
+@media (max-width: 900px) {
+  .case-study-overview-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .case-study-section,
+  .case-study-features,
+  .case-study-result {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding: 100px 0;
+  }
+
+  .case-study-section-label {
+    flex-direction: row;
+    gap: 14px;
+  }
+
+  .case-study-browser-screen {
+    min-height: 430px;
+  }
+
+  .case-study-feature-list article {
+    min-height: 220px;
+  }
+}
+
+@media (max-width: 600px) {
+  .case-study-hero {
+    padding-bottom: 60px;
+  }
+
+  .case-study-overview-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .case-study-section,
+  .case-study-features,
+  .case-study-result {
+    padding: 80px 0;
+  }
+
+  .case-study-section-content h2,
+  .case-study-result-content h2 {
+    font-size: 42px;
+    letter-spacing: -.045em;
+  }
+
+  .case-study-showcase {
+    padding: 80px 0;
+  }
+
+  .case-study-showcase-header {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .case-study-browser-screen {
+    min-height: 360px;
+    padding: 30px;
+  }
+
+  .case-study-browser-screen strong {
+    font-size: 48px;
+  }
+
+  .case-study-feature-list {
+    grid-template-columns: 1fr;
+  }
+
+  .case-study-feature-list article {
+    min-height: auto;
+    padding: 28px;
+  }
+
+  .case-study-feature-list h3 {
+    margin-top: 40px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .case-study-result-content a,
+  .case-study-result-content a span {
+    transition: none !important;
+  }
+
+  .case-study-result-content a:hover,
+  .case-study-result-content a:hover span {
+    transform: none;
+  }
+}

@@ -1,4 +1,5 @@
 ﻿import { useLayoutEffect, useRef } from "react";
+import { Link } from "react-router-dom";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
@@ -35,26 +36,6 @@ export default function Footer() {
           "-=0.45"
         )
         .from(
-          ".footer-middle h2",
-          {
-            y: 75,
-            opacity: 0,
-            duration: 1,
-            ease: "power3.out",
-          },
-          "-=0.25"
-        )
-        .from(
-          ".footer-mail",
-          {
-            y: 25,
-            opacity: 0,
-            duration: 0.6,
-            ease: "power3.out",
-          },
-          "-=0.4"
-        )
-        .from(
           ".footer-bottom",
           {
             y: 20,
@@ -74,7 +55,7 @@ export default function Footer() {
       <div className="footer-top">
         <div className="footer-brand">
           <span className="footer-logo">
-            JVS<span>®</span>
+            JVS<span>&reg;</span>
           </span>
 
           <p>
@@ -98,29 +79,14 @@ export default function Footer() {
             <a href="mailto:gadejayant857@gmail.com">
               Email
             </a>
-            <a href="#contact">Start a project</a>
+            <Link to="/contact">Start a project</Link>
           </div>
         </div>
       </div>
 
-      <div className="footer-middle">
-        <h2>
-          LET'S BUILD
-          <span>WHAT'S NEXT.</span>
-        </h2>
-
-        <a
-          href="mailto:gadejayant857@gmail.com"
-          className="footer-mail"
-        >
-          gadejayant857@gmail.com
-          <span>↗</span>
-        </a>
-      </div>
-
       <div className="footer-bottom">
-        <span>JVS® STUDIO / NAGPUR, INDIA</span>
-        <span>© 2026 JVS STUDIO</span>
+        <span>JVS&reg; STUDIO / NAGPUR, INDIA</span>
+        <span>&copy; 2026 JVS STUDIO</span>
         <span>BUILT WITH INTENT.</span>
       </div>
     </footer>

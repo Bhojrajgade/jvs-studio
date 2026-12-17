@@ -1,4 +1,5 @@
 ﻿import { useLayoutEffect, useRef } from "react";
+import { Link } from "react-router-dom";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
@@ -100,13 +101,13 @@ export default function ProjectCta() {
         </div>
 
         <span className="cta-location">
-          JVS STUDIO / LET'S BUILD
+          JVS STUDIO / LET&apos;S BUILD
         </span>
       </div>
 
       <div className="cta-main">
         <p className="cta-kicker">
-          HAVE AN IDEA? LET'S MAKE IT REAL.
+          HAVE AN IDEA? LET&apos;S MAKE IT REAL.
         </p>
 
         <h2>
@@ -116,13 +117,13 @@ export default function ProjectCta() {
 
         <p className="cta-description">
           Tell us about your business, your idea, or simply what you want
-          to improve. We'll take it from there.
+          to improve. We&apos;ll take it from there.
         </p>
 
-        <a href="mailto:gadejayant857@gmail.com" className="cta-button">
+        <Link to="/contact" className="cta-button">
           Start a project
-          <span>↗</span>
-        </a>
+          <span>&#8599;</span>
+        </Link>
       </div>
 
       <div className="cta-bottom">

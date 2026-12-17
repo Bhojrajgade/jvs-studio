@@ -10,6 +10,8 @@ const projects = [
     description:
       "A premium digital presence designed to showcase photography services, build trust, and turn visitors into enquiries.",
     status: "CLIENT PROJECT",
+    url: "https://shree-photo-studio-1.onrender.com",
+    action: "View live website",
   },
   {
     number: "02",
@@ -32,87 +34,102 @@ const projects = [
 export default function Work() {
   return (
     <main className="inner-page work-page">
-      <section className="inner-hero">
-        <div className="inner-hero-top">
-          <span>02</span>
-          <span>SELECTED WORK</span>
-        </div>
+      <PageReveal>
+        <section className="inner-hero">
+          <div className="inner-hero-top">
+            <span>02</span>
+            <span>SELECTED WORK</span>
+          </div>
 
-        <div className="inner-hero-content">
-          <p className="inner-kicker">JVS STUDIO — PROJECTS</p>
+          <div className="inner-hero-content">
+            <p className="inner-kicker">JVS STUDIO — PROJECTS</p>
 
-          <h1>
-            Work that
-            <span>speaks for itself.</span>
-          </h1>
+            <h1>
+              Work that
+              <span>speaks for itself.</span>
+            </h1>
 
-          <p>
-            A selection of websites and digital experiences designed and
-            developed by JVS Studio.
-          </p>
-        </div>
-      </section>
+            <p>
+              A selection of websites and digital experiences designed and
+              developed by JVS Studio.
+            </p>
+          </div>
+        </section>
 
-      <section className="work-list">
-        {projects.map((project) => (
-          <article className="work-project" key={project.number}>
-            <div className="work-project-header">
-              <span>{project.number}</span>
-              <span>{project.category}</span>
-              <span>{project.status}</span>
-            </div>
+        <section className="work-list">
+          {projects.map((project) => (
+            <article className="work-project" key={project.number}>
+              <div className="work-project-header">
+                <span>{project.number}</span>
+                <span>{project.category}</span>
+                <span>{project.status}</span>
+              </div>
 
-            <div className="work-project-visual">
-              <div className="work-browser">
-                <div className="work-browser-bar">
-                  <div className="work-browser-dots">
-                    <i />
-                    <i />
-                    <i />
+              <div className="work-project-visual">
+                <div className="work-browser">
+                  <div className="work-browser-bar">
+                    <div className="work-browser-dots">
+                      <i />
+                      <i />
+                      <i />
+                    </div>
+
+                    <span>
+                      jvs.studio / {project.title.toLowerCase()}
+                    </span>
                   </div>
 
-                  <span>jvs.studio / {project.title.toLowerCase()}</span>
-                </div>
-
-                <div className="work-browser-screen">
-                  <span>{project.category}</span>
-                  <strong>{project.title}</strong>
+                  <div className="work-browser-screen">
+                    <span>{project.category}</span>
+                    <strong>{project.title}</strong>
+                  </div>
                 </div>
               </div>
-            </div>
 
-            <div className="work-project-info">
-              <h2>{project.title}</h2>
+              <div className="work-project-info">
+                <h2>{project.title}</h2>
 
-              <p>{project.description}</p>
+                <p>{project.description}</p>
 
-              <div className="work-project-actions">
-                <button type="button">
-                  View project <span>↗</span>
-                </button>
+                <div className="work-project-actions">
+                  {project.url ? (
+                    <a
+                      href={project.url}
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      {project.action} <span>↗</span>
+                    </a>
+                  ) : (
+                    <button type="button" disabled>
+                      Coming soon <span>↗</span>
+                    </button>
+                  )}
 
-                <Link to="/contact">
-                  Build something similar <span>↗</span>
-                </Link>
+                  <Link to="/contact">
+                    Build something similar <span>↗</span>
+                  </Link>
+                </div>
               </div>
-            </div>
-          </article>
-        ))}
-      </section>
+            </article>
+          ))}
+        </section>
 
-      <section className="inner-page-cta">
-        <p>HAVE A PROJECT IN MIND?</p>
+        <section className="inner-page-cta">
+          <p>HAVE A PROJECT IN MIND?</p>
 
-        <h2>
-          Let&apos;s make your
-          <span>next project.</span>
-        </h2>
+          <h2>
+            Let&apos;s make your
+            <span>next project.</span>
+          </h2>
 
-        <Link to="/contact">
-          Start a project <span>↗</span>
-        </Link>
-      </section>
+          <Link to="/contact">
+            Start a project <span>↗</span>
+          </Link>
+        </section>
+      </PageReveal>
+
       <Footer />
-</main>
+    </main>
   );
 }

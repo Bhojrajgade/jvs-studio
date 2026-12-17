@@ -1,4 +1,5 @@
 import { useLayoutEffect, useRef } from "react";
+import { Link } from "react-router-dom";
 import gsap from "gsap";
 import Navbar from "../components/Navbar";
 
@@ -183,7 +184,7 @@ export default function Hero() {
       <div className="hero-grid">
         <div className="hero-copy">
           <p className="eyebrow">
-            DIGITAL STUDIO <span>•</span> NAGPUR / INDIA
+            DIGITAL STUDIO <span>&#8226;</span> NAGPUR / INDIA
           </p>
 
           <h1>
@@ -200,12 +201,12 @@ export default function Hero() {
 
             <div className="hero-actions">
               <a href="#work" className="primary-btn">
-                Explore our work <span>↗</span>
+                Explore our work <span>&#8599;</span>
               </a>
 
-              <a href="#contact" className="secondary-btn">
+              <Link to="/contact" className="secondary-btn">
                 Start a project
-              </a>
+              </Link>
             </div>
           </div>
         </div>
@@ -223,7 +224,7 @@ export default function Hero() {
 
               <span>thehavenhotel.com</span>
 
-              <div className="browser-menu">•••</div>
+              <div className="browser-menu">&#8226;&#8226;&#8226;</div>
             </div>
 
             <div className="website-preview">
@@ -246,7 +247,7 @@ export default function Hero() {
                   unforgettable.
                 </h2>
 
-                <button>Explore The Haven ↗</button>
+                <button>Explore The Haven &#8599;</button>
               </div>
 
               <div className="preview-footer">
@@ -270,7 +271,7 @@ export default function Hero() {
 
       <div className="hero-meta">
         <span>SCROLL TO EXPLORE</span>
-        <span>↓</span>
+                <span>&#8595;</span>
         <span>(C) 2026 JVS STUDIO</span>
       </div>
     </section>

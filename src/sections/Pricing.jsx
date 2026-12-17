@@ -1,4 +1,5 @@
-﻿import { useLayoutEffect, useRef } from "react";
+import { useLayoutEffect, useRef } from "react";
+import { Link } from "react-router-dom";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
@@ -8,7 +9,7 @@ const plans = [
   {
     number: "01",
     name: "STARTER",
-    price: "₹7,999+",
+    price: "7,999+",
     description:
       "For businesses that need a clean, professional presence online.",
     features: [
@@ -21,7 +22,7 @@ const plans = [
   {
     number: "02",
     name: "BUSINESS",
-    price: "₹14,999+",
+    price: "14,999+",
     description:
       "For growing businesses ready for a stronger digital presence.",
     features: [
@@ -35,7 +36,7 @@ const plans = [
   {
     number: "03",
     name: "PREMIUM",
-    price: "₹24,999+",
+    price: "24,999+",
     description:
       "For brands that want a distinctive experience built around them.",
     features: [
@@ -190,7 +191,7 @@ export default function Pricing() {
 
             <div className="price-main">
               <p>{plan.name}</p>
-              <h3>{plan.price}</h3>
+              <h3>&#8377;{plan.price}</h3>
 
               <span className="price-description">
                 {plan.description}
@@ -208,7 +209,7 @@ export default function Pricing() {
 
             <button className="price-button">
               Start with {plan.name.toLowerCase()}
-              <span>↗</span>
+        <span>&#8599;</span>
             </button>
           </article>
         ))}
@@ -225,9 +226,9 @@ export default function Pricing() {
           direction, scope, and experience together.
         </p>
 
-        <button>
+        <Link to="/contact">
           Let's talk <span>↗</span>
-        </button>
+        </Link>
       </div>
 
       <div className="pricing-footer">
