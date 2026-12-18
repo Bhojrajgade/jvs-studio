@@ -22,8 +22,9 @@ const projects = [
   {
     number: "03",
     category: "RESTAURANT / HOSPITALITY",
-    title: "NOIR",
-    description: "A refined digital identity for an intimate dining experience.",
+    title: "EMBER & OAK",
+    description:
+      "A cinematic digital experience for a modern restaurant and dining experience.",
     type: "restaurant",
   },
 ];
@@ -33,44 +34,113 @@ function ProjectVisual({ type }) {
     <div className={`project-visual project-${type}`}>
       <div className="project-window">
         <div className="project-window-top">
-          <span>●</span>
-          <span>●</span>
-          <span>●</span>
+          <span>&#9679;</span>
+          <span>&#9679;</span>
+          <span>&#9679;</span>
         </div>
 
         {type === "hotel" && (
-          <div className="mock-hotel">
-            <small>THE HAVEN</small>
-            <h3>
-              Stay somewhere
-              <br />
-              unforgettable.
-            </h3>
-            <span>GOA · INDIA</span>
+          <div className="hotel-mini-site">
+            <div className="hotel-mini-image">
+              <div className="hotel-mini-image-overlay" />
+              <span className="hotel-mini-location">THE HAVEN / NAGPUR</span>
+            </div>
+
+            <div className="hotel-mini-copy">
+              <small>A QUIET PLACE TO ARRIVE</small>
+              <h3>
+                Stay
+                <br />
+                <em>slowly.</em>
+              </h3>
+              <p>
+                Modern hospitality shaped around calm architecture,
+                warm materials, and considered service.
+              </p>
+
+              <span className="hotel-mini-action">
+                DISCOVER THE HAVEN <b>&#8594;</b>
+              </span>
+            </div>
+
+            <div className="hotel-mini-footer">
+              <span>PRIVATE STAY</span>
+              <span>MODERN HOSPITALITY</span>
+            </div>
           </div>
         )}
 
         {type === "photo" && (
-          <div className="mock-photo">
-            <small>FRAME / 26</small>
-            <h3>
-              Stories
-              <br />
-              in focus.
-            </h3>
-            <div className="photo-block" />
+          <div className="frame-mini-site">
+            <div className="frame-mini-image" />
+            <div className="frame-mini-overlay" />
+
+            <div className="frame-mini-top">
+              <span>FRAME</span>
+              <span>PHOTOGRAPHY / NAGPUR</span>
+            </div>
+
+            <div className="frame-mini-copy">
+              <small>MOMENTS WORTH KEEPING</small>
+
+              <h3>
+                Stories
+                <br />
+                <em>in focus.</em>
+              </h3>
+
+              <p>
+                An editorial photography experience built around
+                stories, people, and frames that feel like you.
+              </p>
+
+              <span>
+                EXPLORE FRAME <b>&#8599;</b>
+              </span>
+            </div>
+
+            <div className="frame-mini-bottom">
+              <span>WEDDINGS / PORTRAITS / EDITORIAL</span>
+              <span>FRAME / 01</span>
+            </div>
           </div>
         )}
 
         {type === "restaurant" && (
-          <div className="mock-restaurant">
-            <small>NOIR</small>
-            <h3>
-              THE ART
-              <br />
-              OF DINING.
-            </h3>
-            <span>DINNER · 7PM</span>
+          <div className="restaurant-mini-site">
+            <div className="restaurant-mini-nav">
+              <strong>EMBER &amp; OAK</strong>
+
+              <div>
+                <span>MENU</span>
+                <span>STORY</span>
+                <span>RESERVE</span>
+              </div>
+            </div>
+
+            <div className="restaurant-mini-hero">
+              <small>MODERN DINING / NAGPUR</small>
+
+              <h3>
+                Taste
+                <br />
+                <em>with intent.</em>
+              </h3>
+
+              <p>
+                A contemporary dining experience built around fire,
+                seasonal ingredients, and unforgettable evenings.
+              </p>
+
+              <span className="restaurant-mini-cta">
+                RESERVE A TABLE <b>&#8599;</b>
+              </span>
+            </div>
+
+            <div className="restaurant-mini-footer">
+              <span>OPEN FIRE KITCHEN</span>
+              <span>EMBER &amp; OAK</span>
+            </div>
           </div>
         )}
       </div>
@@ -194,8 +264,19 @@ export default function SelectedWork() {
                 <p>{project.description}</p>
               </div>
 
-              <button className="project-link">
-                View design <span>↗</span>
+              <button
+                className="project-link"
+                onClick={() => {
+                  if (project.type === "hotel") {
+                    window.location.href = "/designs/the-haven";
+                  } else if (project.type === "restaurant") {
+                    window.location.href = "/designs/ember-oak";
+                  } else if (project.type === "photo") {
+                    window.location.href = "/designs/frame";
+                  }
+                }}
+              >
+                View design <span>&#8599;</span>
               </button>
             </div>
           </article>

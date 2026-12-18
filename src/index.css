@@ -351,6 +351,11 @@ button {
   letter-spacing: 2px;
 }
 
+@media (min-width: 900px) {
+  .hero-visual .website-preview {
+    aspect-ratio: 1.12;
+  }
+}
 .website-preview {
   position: relative;
 
@@ -1338,7 +1343,7 @@ button {
 }
 
 /* =====================================================
-   JVS DIFFERENCE � CINEMATIC EXPERIENCE
+   JVS DIFFERENCE ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¯ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¿ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â½ CINEMATIC EXPERIENCE
 ===================================================== */
 
 .jvs-difference {
@@ -1873,7 +1878,7 @@ button {
 }
 
 /* =====================================================
-   HOW WE BUILD — JVS PROCESS
+   HOW WE BUILD ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¦ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â JVS PROCESS
 ===================================================== */
 
 .build-section {
@@ -2474,7 +2479,7 @@ button {
   }
 }
 /* =====================================================
-   HOW WE BUILD — POLISH PASS
+   HOW WE BUILD ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¦ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â POLISH PASS
 ===================================================== */
 
 .build-intro h2 span {
@@ -2567,7 +2572,7 @@ button {
   }
 }
 /* =========================================================
-   JVS STUDIO — NEXT SECTIONS
+   JVS STUDIO ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¦ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â NEXT SECTIONS
    ========================================================= */
 
 /* =========================
@@ -5785,7 +5790,7 @@ button {
   opacity: 1 !important;
 }
 
-/* JVS HERO VIDEO — FINAL LAYER FIX */
+/* JVS HERO VIDEO ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¦ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â FINAL LAYER FIX */
 .hero-live-background {
   position: absolute !important;
   inset: 0 !important;
@@ -5861,7 +5866,7 @@ button {
       );
   }
 }
-/* JVS HERO BROWSER — KEEP FULL MOCKUP VISIBLE */
+/* JVS HERO BROWSER ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¦ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â KEEP FULL MOCKUP VISIBLE */
 .hero-visual {
   position: relative !important;
   z-index: 5 !important;
@@ -5896,7 +5901,7 @@ button {
   }
 }
 /* =========================================================
-   JVS STUDIO — MULTI PAGE SYSTEM
+   JVS STUDIO ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¦ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â MULTI PAGE SYSTEM
    ========================================================= */
 
 .inner-page {
@@ -6692,7 +6697,7 @@ button {
 }
 
 /* =========================================================
-   JVS NAVBAR — RESPONSIVE MOBILE MENU
+   JVS NAVBAR ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¦ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â RESPONSIVE MOBILE MENU
    ========================================================= */
 
 .navbar {
@@ -6813,7 +6818,7 @@ button {
 }
 
 /* =========================================================
-   JVS FINAL POLISH — INNER PAGES + MOBILE WHATSAPP
+   JVS FINAL POLISH ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¦ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â INNER PAGES + MOBILE WHATSAPP
    ========================================================= */
 
 .inner-page {
@@ -6906,7 +6911,7 @@ button {
 }
 
 /* =========================================================
-   JVS FINAL POLISH — INNER PAGES + MOBILE WHATSAPP
+   JVS FINAL POLISH ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¦ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â INNER PAGES + MOBILE WHATSAPP
    ========================================================= */
 
 .inner-page {
@@ -6999,7 +7004,7 @@ button {
 }
 
 /* =========================================================
-   JVS HERO — DESKTOP FIT FIX
+   JVS HERO ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¦ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â DESKTOP FIT FIX
    Keeps the complete hero composition inside the viewport.
    ========================================================= */
 
@@ -7102,7 +7107,7 @@ button {
   }
 }
 
-/* JVS HERO — BROWSER HEIGHT POLISH */
+/* JVS HERO ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¦ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â BROWSER HEIGHT POLISH */
 
 @media (min-width: 901px) {
   .hero-visual {
@@ -7138,7 +7143,7 @@ button {
 }
 
 /* =========================================================
-   JVS — WHATSAPP ENQUIRY BUTTON
+   JVS ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¦ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â WHATSAPP ENQUIRY BUTTON
    Visible on desktop + mobile
    ========================================================= */
 
@@ -7399,7 +7404,7 @@ button {
     transition: none;
   }
 }
-/* JVS CONTACT ICONS — VERTICAL */
+/* JVS CONTACT ICONS ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¦ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â VERTICAL */
 .mobile-whatsapp,
 .mobile-phone {
   position: fixed;
@@ -7464,7 +7469,7 @@ button {
     height: 20px;
   }
 }
-/* JVS CONTACT ICONS — PERFECT CIRCLES */
+/* JVS CONTACT ICONS ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¦ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â PERFECT CIRCLES */
 .mobile-whatsapp,
 .mobile-phone {
   box-sizing: border-box;
@@ -7526,6 +7531,417 @@ button {
   .mobile-phone svg {
     width: 18px !important;
     height: 18px !important;
+  }
+}
+
+
+/* JVS HERO - WEBSITE TRANSFORMATION PREVIEW */
+/* TRANSFORMATION PREVIEW - PREMIUM POLISH */
+/* TRANSFORMATION V2 - EDITORIAL UPGRADE */
+
+.hero-visual .transformation-preview {
+  position: relative;
+  isolation: isolate;
+}
+
+.hero-visual .transformation-preview::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px);
+  background-size: 34px 34px;
+  mask-image: linear-gradient(to bottom, rgba(0,0,0,.65), transparent 85%);
+}
+
+.hero-visual .transformation-preview > * {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-visual .transform-header {
+  margin-bottom: 22px;
+}
+
+.hero-visual .transform-header span:first-child {
+  color: rgba(217,255,74,.72);
+}
+
+.hero-visual .transform-panel {
+  border-radius: 2px;
+}
+
+.hero-visual .transform-panel > small {
+  letter-spacing: .22em;
+}
+
+.hero-visual .transform-before {
+  background:
+    linear-gradient(145deg, rgba(255,255,255,.035), rgba(255,255,255,.01));
+}
+
+.hero-visual .transform-after {
+  background:
+    linear-gradient(145deg, rgba(217,255,74,.07), rgba(255,255,255,.015));
+}
+
+.hero-visual .transform-new-title {
+  font-size: clamp(28px, 3vw, 42px);
+  line-height: .82;
+  letter-spacing: -.055em;
+  margin-top: 42px;
+}
+
+.hero-visual .transform-new-title em {
+  color: rgba(255,255,255,.72);
+}
+
+.hero-visual .transform-new-meta {
+  letter-spacing: .19em;
+  line-height: 1.5;
+}
+
+.hero-visual .transform-new-button {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(217,255,74,.35);
+  transition:
+    transform 300ms ease,
+    box-shadow 300ms ease;
+}
+
+.hero-visual .transform-new-button::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 80%;
+  height: 100%;
+  transform: skewX(-20deg);
+  background: rgba(255,255,255,.28);
+  transition: left 550ms ease;
+}
+
+.hero-visual .transform-after:hover .transform-new-button {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(217,255,74,.12);
+}
+
+.hero-visual .transform-after:hover .transform-new-button::after {
+  left: 140%;
+}
+
+.hero-visual .transform-arrow {
+  border-color: rgba(217,255,74,.25);
+  color: rgba(217,255,74,.9);
+}
+
+.hero-visual .transform-footer {
+  letter-spacing: .17em;
+}
+
+.hero-visual .transform-footer span:first-child {
+  color: rgba(217,255,74,.58);
+}
+
+@media (max-width: 800px) {
+  .hero-visual .transform-new-title {
+    margin-top: 30px;
+    font-size: 24px;
+  }
+
+  .hero-visual .transform-header {
+    margin-bottom: 16px;
+  }
+}
+
+
+
+.hero-visual .transformation-preview {
+  background:
+    radial-gradient(circle at 86% 12%, rgba(217,255,74,.16), transparent 25%),
+    radial-gradient(circle at 8% 90%, rgba(255,255,255,.055), transparent 30%),
+    linear-gradient(135deg, #181a17 0%, #0b0c0b 72%);
+  box-shadow:
+    inset 0 0 0 1px rgba(255,255,255,.025),
+    inset 0 -80px 120px rgba(0,0,0,.18);
+}
+
+.hero-visual .transform-header {
+  position: relative;
+  z-index: 2;
+  letter-spacing: .2em;
+}
+
+.hero-visual .transform-stage {
+  position: relative;
+}
+
+.hero-visual .transform-stage::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 8%;
+  bottom: 8%;
+  width: 1px;
+  background: linear-gradient(
+    transparent,
+    rgba(217,255,74,.25),
+    transparent
+  );
+}
+
+.hero-visual .transform-panel {
+  position: relative;
+  overflow: hidden;
+  transition:
+    transform 400ms cubic-bezier(.22,1,.36,1),
+    border-color 300ms ease;
+}
+
+.hero-visual .transform-panel::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    125deg,
+    rgba(255,255,255,.07),
+    transparent 28%,
+    transparent 72%,
+    rgba(255,255,255,.025)
+  );
+}
+
+.hero-visual .transform-before:hover {
+  transform: translateY(-4px);
+}
+
+.hero-visual .transform-after:hover {
+  transform: translateY(-7px);
+  border-color: rgba(217,255,74,.38);
+}
+
+.hero-visual .transform-after {
+  box-shadow:
+    0 18px 45px rgba(0,0,0,.28),
+    0 0 45px rgba(217,255,74,.035);
+}
+
+.hero-visual .transform-site {
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.04);
+}
+
+.hero-visual .transform-after .transform-site {
+  background:
+    radial-gradient(circle at 80% 15%, rgba(217,255,74,.12), transparent 32%),
+    linear-gradient(145deg, #161816, #090a09);
+}
+
+.hero-visual .transform-new-title {
+  text-shadow: 0 12px 35px rgba(0,0,0,.45);
+}
+
+.hero-visual .transform-arrow {
+  position: relative;
+  z-index: 3;
+  background: rgba(10,10,10,.8);
+  box-shadow: 0 0 25px rgba(217,255,74,.08);
+}
+
+.hero-visual .transform-footer span {
+  transition: color 250ms ease;
+}
+
+.hero-visual .transformation-preview:hover .transform-footer span {
+  color: rgba(255,255,255,.55);
+}
+
+@media (max-width: 800px) {
+  .hero-visual .transform-stage::before {
+    display: none;
+  }
+}
+
+
+
+.hero-visual .transformation-preview {
+  padding: 22px;
+  background:
+    radial-gradient(circle at 78% 18%, rgba(217,255,74,.12), transparent 32%),
+    linear-gradient(135deg, #171816, #0c0d0c 70%);
+  color: #fff;
+}
+
+.hero-visual .transform-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 18px;
+  font-size: 7px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,.45);
+}
+
+.hero-visual .transform-stage {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 10px;
+}
+
+.hero-visual .transform-panel {
+  min-height: 245px;
+  padding: 12px;
+  border: 1px solid rgba(255,255,255,.1);
+  background: rgba(255,255,255,.025);
+}
+
+.hero-visual .transform-panel > small {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 7px;
+  letter-spacing: .18em;
+  color: rgba(255,255,255,.38);
+}
+
+.hero-visual .transform-before {
+  opacity: .62;
+}
+
+.hero-visual .transform-after {
+  border-color: rgba(217,255,74,.22);
+  background:
+    linear-gradient(145deg, rgba(217,255,74,.06), rgba(255,255,255,.02));
+}
+
+.hero-visual .transform-site {
+  height: 205px;
+  padding: 16px;
+  position: relative;
+  overflow: hidden;
+  background: #101110;
+}
+
+.hero-visual .transform-before .transform-site {
+  background: #d9d9d4;
+  color: #202020;
+}
+
+.hero-visual .transform-mini-logo {
+  color: rgba(0,0,0,.55);
+}
+
+.hero-visual .transform-old-title {
+  margin-top: 42px;
+  font-size: 21px;
+  line-height: .95;
+  font-weight: 600;
+}
+
+.hero-visual .transform-old-line {
+  width: 72%;
+  height: 3px;
+  margin-top: 22px;
+  background: rgba(0,0,0,.18);
+}
+
+.hero-visual .transform-old-line.short {
+  width: 48%;
+  margin-top: 7px;
+}
+
+.hero-visual .transform-old-button {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 7px 10px;
+  border: 1px solid rgba(0,0,0,.25);
+  font-size: 6px;
+  letter-spacing: .12em;
+}
+
+.hero-visual .transform-new-title {
+  margin-top: 34px;
+  font-size: 27px;
+  line-height: .88;
+  letter-spacing: -.045em;
+  font-weight: 600;
+}
+
+.hero-visual .transform-new-title em {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+}
+
+.hero-visual .transform-new-meta {
+  margin-top: 20px;
+  font-size: 6px;
+  letter-spacing: .14em;
+  color: rgba(255,255,255,.48);
+}
+
+.hero-visual .transform-new-button {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 7px 10px;
+  background: #d9ff4a;
+  color: #080908;
+  font-size: 6px;
+  font-weight: 700;
+  letter-spacing: .12em;
+}
+
+.hero-visual .transform-arrow {
+  width: 22px;
+  height: 22px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(255,255,255,.13);
+  border-radius: 50%;
+  color: #d9ff4a;
+  font-size: 10px;
+}
+
+.hero-visual .transform-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255,255,255,.08);
+  font-size: 6px;
+  letter-spacing: .13em;
+  color: rgba(255,255,255,.38);
+}
+
+@media (max-width: 800px) {
+  .hero-visual .transformation-preview {
+    padding: 16px;
+  }
+
+  .hero-visual .transform-panel {
+    min-height: 205px;
+  }
+
+  .hero-visual .transform-site {
+    height: 165px;
+  }
+
+  .hero-visual .transform-old-title {
+    margin-top: 30px;
+    font-size: 17px;
+  }
+
+  .hero-visual .transform-new-title {
+    margin-top: 26px;
+    font-size: 21px;
+  }
+
+  .hero-visual .transform-footer {
+    font-size: 5px;
   }
 }
 
@@ -8247,5 +8663,1567 @@ html, body, #root { margin: 0; padding: 0; }
   .contact-options a,
   .contact-options a strong {
     transition: none !important;
+  }
+}
+/* EMBER & OAK MINI WEBSITE PREVIEW */
+.restaurant-mini-site {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background-image:
+    linear-gradient(90deg, rgba(8,8,8,.78), rgba(8,8,8,.28)),
+    linear-gradient(0deg, rgba(8,8,8,.72), rgba(8,8,8,.08)),
+    url("https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=2400&q=90");
+  background-size: cover;
+  background-position: center;
+  color: #f5f1e9;
+  padding: 24px 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.restaurant-mini-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(255,255,255,.12);
+  padding-bottom: 15px;
+}
+
+.restaurant-mini-nav strong {
+  font-size: 11px;
+  letter-spacing: .16em;
+  font-weight: 600;
+}
+
+.restaurant-mini-nav div {
+  display: flex;
+  gap: 16px;
+}
+
+.restaurant-mini-nav span {
+  font-size: 7px;
+  letter-spacing: .12em;
+  color: rgba(245,241,233,.58);
+}
+
+.restaurant-mini-hero {
+  max-width: 430px;
+  margin: auto 0;
+}
+
+.restaurant-mini-hero small {
+  display: block;
+  margin-bottom: 15px;
+  font-size: 7px;
+  letter-spacing: .18em;
+  color: rgba(245,241,233,.52);
+}
+
+.restaurant-mini-hero h3 {
+  margin: 0;
+  font-size: clamp(30px, 4vw, 54px);
+  line-height: .86;
+  letter-spacing: -.055em;
+  font-weight: 500;
+}
+
+.restaurant-mini-hero h3 em {
+  font-style: italic;
+  color: rgba(245,241,233,.62);
+}
+
+.restaurant-mini-hero p {
+  max-width: 280px;
+  margin: 18px 0;
+  font-size: 8px;
+  line-height: 1.6;
+  color: rgba(245,241,233,.5);
+}
+
+.restaurant-mini-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 12px;
+  background: #f1eadc;
+  color: #111;
+  font-size: 7px;
+  letter-spacing: .08em;
+  font-weight: 700;
+}
+
+.restaurant-mini-cta b {
+  font-size: 9px;
+}
+
+.restaurant-mini-footer {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255,255,255,.1);
+  font-size: 6px;
+  letter-spacing: .14em;
+  color: rgba(245,241,233,.42);
+}
+
+/* THE HAVEN MINI SHOWCASE */
+
+.hotel-mini-site {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: #e8e3da;
+  color: #25231f;
+  display: grid;
+  grid-template-columns: 46% 54%;
+  grid-template-rows: 1fr auto;
+  font-family: "DM Sans", Arial, sans-serif;
+}
+
+.hotel-mini-image {
+  position: relative;
+  grid-column: 2;
+  grid-row: 1 / 3;
+  min-height: 100%;
+  background-image: url("https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&w=2400&q=90");
+  background-size: cover;
+  background-position: center;
+}
+
+.hotel-mini-image-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(20, 18, 15, 0.04),
+    rgba(20, 18, 15, 0.30)
+  );
+}
+
+.hotel-mini-location {
+  position: absolute;
+  left: 22px;
+  bottom: 20px;
+  z-index: 2;
+  color: #fff;
+  font-size: 8px;
+  letter-spacing: 0.18em;
+  font-weight: 600;
+}
+
+.hotel-mini-copy {
+  grid-column: 1;
+  grid-row: 1;
+  padding: 30px 28px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: #e8e3da;
+}
+
+.hotel-mini-copy small {
+  display: block;
+  margin-bottom: 14px;
+  font-size: 8px;
+  letter-spacing: 0.2em;
+  font-weight: 700;
+  color: #777066;
+}
+
+.hotel-mini-copy h3 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(30px, 3.5vw, 54px);
+  line-height: 0.92;
+  font-weight: 400;
+  letter-spacing: -0.04em;
+}
+
+.hotel-mini-copy h3 em {
+  font-style: italic;
+  font-weight: 400;
+}
+
+.hotel-mini-copy p {
+  max-width: 260px;
+  margin: 18px 0 20px;
+  font-size: 10px;
+  line-height: 1.55;
+  color: #716c64;
+}
+
+.hotel-mini-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  font-size: 8px;
+  letter-spacing: 0.14em;
+  font-weight: 700;
+}
+
+.hotel-mini-action b {
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.hotel-mini-footer {
+  grid-column: 1;
+  grid-row: 2;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 28px;
+  border-top: 1px solid rgba(37, 35, 31, 0.16);
+  background: #e8e3da;
+  color: #777066;
+  font-size: 7px;
+  letter-spacing: 0.16em;
+  font-weight: 700;
+}
+
+@media (max-width: 700px) {
+  .hotel-mini-site {
+    grid-template-columns: 1fr;
+    grid-template-rows: 48% 1fr auto;
+  }
+
+  .hotel-mini-image {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .hotel-mini-copy {
+    grid-column: 1;
+    grid-row: 2;
+    padding: 20px;
+  }
+
+  .hotel-mini-copy h3 {
+    font-size: 34px;
+  }
+
+  .hotel-mini-copy p {
+    margin: 10px 0 14px;
+  }
+
+  .hotel-mini-footer {
+    grid-column: 1;
+    grid-row: 3;
+    padding: 10px 20px;
+  }
+}
+/* =========================================================
+   REAL DEMO PREVIEWS ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â THE HAVEN / EMBER & OAK
+   ========================================================= */
+
+.design-browser-screen-haven {
+  position: relative !important;
+  padding: 0 !important;
+  display: block !important;
+  overflow: hidden !important;
+  min-height: 100% !important;
+  background: #24211d !important;
+  color: #f5f1e9 !important;
+}
+
+.design-haven-hero-image {
+  position: absolute;
+  inset: 0;
+  background-image: url("https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&w=2400&q=90");
+  background-size: cover;
+  background-position: center;
+  transform: scale(1.02);
+}
+
+.design-haven-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(18,16,13,.82), rgba(18,16,13,.22) 72%),
+    linear-gradient(0deg, rgba(18,16,13,.72), transparent 60%);
+}
+
+.design-haven-content {
+  position: absolute;
+  z-index: 2;
+  left: 8%;
+  bottom: 10%;
+  width: min(52%, 460px);
+}
+
+.design-haven-content small {
+  display: block;
+  margin-bottom: 18px;
+  color: rgba(245,241,233,.62);
+  font-size: 9px;
+  letter-spacing: .2em;
+}
+
+.design-haven-content h3 {
+  margin: 0;
+  color: #f5f1e9;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(38px, 5vw, 76px);
+  line-height: .9;
+  font-weight: 400;
+  letter-spacing: -.055em;
+}
+
+.design-haven-content h3 em {
+  display: block;
+  font-style: italic;
+  font-weight: 400;
+}
+
+.design-haven-content p {
+  max-width: 360px;
+  margin: 20px 0 22px;
+  color: rgba(245,241,233,.68);
+  font-size: 11px;
+  line-height: 1.65;
+}
+
+.design-haven-content span {
+  color: #f5f1e9;
+  font-size: 9px;
+  letter-spacing: .16em;
+  font-weight: 600;
+}
+
+.design-haven-location {
+  position: absolute;
+  z-index: 2;
+  right: 6%;
+  bottom: 7%;
+  color: rgba(245,241,233,.58);
+  font-size: 8px;
+  letter-spacing: .17em;
+}
+
+.design-browser-screen-ember {
+  position: relative !important;
+  padding: 0 !important;
+  display: block !important;
+  overflow: hidden !important;
+  min-height: 100% !important;
+  background: #0b0a09 !important;
+  color: #f1ece2 !important;
+}
+
+.design-ember-hero-image {
+  position: absolute;
+  inset: 0;
+  background-image: url("https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=2400&q=90");
+  background-size: cover;
+  background-position: center;
+  transform: scale(1.02);
+}
+
+.design-ember-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(0,0,0,.82), rgba(0,0,0,.18) 72%),
+    linear-gradient(0deg, rgba(11,10,9,.82), transparent 62%);
+}
+
+.design-ember-content {
+  position: absolute;
+  z-index: 2;
+  left: 8%;
+  bottom: 10%;
+  width: min(58%, 500px);
+}
+
+.design-ember-content small {
+  display: block;
+  margin-bottom: 18px;
+  color: rgba(241,236,226,.62);
+  font-size: 9px;
+  letter-spacing: .2em;
+}
+
+.design-ember-content h3 {
+  margin: 0;
+  color: #f1ece2;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(38px, 5vw, 76px);
+  line-height: .88;
+  font-weight: 500;
+  letter-spacing: -.055em;
+}
+
+.design-ember-content h3 em {
+  display: block;
+  color: rgba(241,236,226,.68);
+  font-style: italic;
+  font-weight: 400;
+}
+
+.design-ember-content p {
+  max-width: 390px;
+  margin: 20px 0 22px;
+  color: rgba(241,236,226,.65);
+  font-size: 11px;
+  line-height: 1.65;
+}
+
+.design-ember-content span {
+  color: #f1ece2;
+  font-size: 9px;
+  letter-spacing: .16em;
+  font-weight: 600;
+}
+
+.design-ember-brand {
+  position: absolute;
+  z-index: 2;
+  top: 8%;
+  right: 7%;
+  color: rgba(241,236,226,.76);
+  font-size: 10px;
+  letter-spacing: .18em;
+}
+
+@media (max-width: 700px) {
+  .design-haven-content,
+  .design-ember-content {
+    left: 7%;
+    bottom: 9%;
+    width: 72%;
+  }
+
+  .design-haven-content h3,
+  .design-ember-content h3 {
+    font-size: 38px;
+  }
+
+  .design-haven-content p,
+  .design-ember-content p {
+    font-size: 10px;
+    margin: 12px 0 16px;
+  }
+
+  .design-haven-location {
+    display: none;
+  }
+}
+
+/* =========================================================
+   FRAME DESIGN SHOWCASE PREVIEW
+   ========================================================= */
+
+.design-browser-screen-frame {
+  position: relative;
+  overflow: hidden;
+  min-height: 100%;
+  background: #111;
+  color: #fff;
+  isolation: isolate;
+}
+
+.design-frame-hero-image {
+  position: absolute;
+  inset: 0;
+  background-image: url("https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2400&q=90");
+  background-size: cover;
+  background-position: center;
+  transform: scale(1.02);
+  transition: transform 1.2s cubic-bezier(.16,1,.3,1);
+}
+
+.design-frame-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(10,10,10,.82) 0%,
+      rgba(10,10,10,.42) 48%,
+      rgba(10,10,10,.12) 100%
+    ),
+    linear-gradient(
+      0deg,
+      rgba(8,8,8,.78) 0%,
+      rgba(8,8,8,.08) 55%,
+      rgba(8,8,8,.32) 100%
+    );
+  z-index: 1;
+}
+
+.design-frame-content {
+  position: absolute;
+  z-index: 2;
+  left: 7%;
+  top: 50%;
+  width: min(72%, 520px);
+  transform: translateY(-50%);
+}
+
+.design-frame-content small {
+  display: block;
+  margin-bottom: 14px;
+  font-size: 8px;
+  line-height: 1;
+  letter-spacing: .22em;
+  font-weight: 600;
+  opacity: .72;
+}
+
+.design-frame-content h3 {
+  margin: 0;
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: clamp(34px, 4.5vw, 72px);
+  line-height: .88;
+  font-weight: 400;
+  letter-spacing: -.045em;
+}
+
+.design-frame-content h3 em {
+  font-style: italic;
+  font-weight: 400;
+}
+
+.design-frame-content p {
+  max-width: 390px;
+  margin: 20px 0 0;
+  font-size: 10px;
+  line-height: 1.7;
+  letter-spacing: .02em;
+  color: rgba(255,255,255,.72);
+}
+
+.design-frame-content span {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 20px;
+  font-size: 8px;
+  letter-spacing: .16em;
+  font-weight: 700;
+}
+
+.design-frame-brand {
+  position: absolute;
+  z-index: 2;
+  top: 7%;
+  right: 6%;
+  font-size: 12px;
+  line-height: 1;
+  letter-spacing: .18em;
+  font-weight: 700;
+}
+
+.design-frame-meta {
+  position: absolute;
+  z-index: 2;
+  right: 6%;
+  bottom: 7%;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-size: 7px;
+  line-height: 1;
+  letter-spacing: .18em;
+  opacity: .7;
+}
+
+.design-card:hover .design-frame-hero-image {
+  transform: scale(1.07);
+}
+
+@media (max-width: 700px) {
+  .design-frame-content {
+    left: 7%;
+    width: 80%;
+  }
+
+  .design-frame-content h3 {
+    font-size: 38px;
+  }
+
+  .design-frame-content p {
+    max-width: 280px;
+    font-size: 9px;
+  }
+
+  .design-frame-meta {
+    display: none;
+  }
+}
+
+
+/* =========================================================
+   FRAME ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â DESIGN CARD PREVIEW FIX
+   ========================================================= */
+
+.design-preview .design-browser-screen-frame {
+  position: relative !important;
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 340px !important;
+  padding: 0 !important;
+  display: block !important;
+  overflow: hidden !important;
+  background: #111 !important;
+  color: #fff !important;
+  isolation: isolate !important;
+}
+
+.design-preview .design-frame-hero-image {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  background-image: url("https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2400&q=90") !important;
+  background-size: cover !important;
+  background-position: center !important;
+  transform: scale(1.01) !important;
+  transition: transform 1.2s cubic-bezier(.16,1,.3,1) !important;
+  z-index: 0 !important;
+}
+
+.design-preview .design-frame-overlay {
+  position: absolute !important;
+  inset: 0 !important;
+  z-index: 1 !important;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(8,8,8,.84) 0%,
+      rgba(8,8,8,.48) 48%,
+      rgba(8,8,8,.12) 100%
+    ),
+    linear-gradient(
+      0deg,
+      rgba(8,8,8,.78) 0%,
+      rgba(8,8,8,.08) 58%,
+      rgba(8,8,8,.28) 100%
+    ) !important;
+  pointer-events: none !important;
+}
+
+.design-preview .design-frame-content {
+  position: absolute !important;
+  z-index: 2 !important;
+  left: 7% !important;
+  top: 50% !important;
+  width: 72% !important;
+  transform: translateY(-50%) !important;
+}
+
+.design-preview .design-frame-content small {
+  display: block !important;
+  margin-bottom: 12px !important;
+  font-size: 8px !important;
+  letter-spacing: .22em !important;
+  font-weight: 600 !important;
+  color: rgba(255,255,255,.72) !important;
+}
+
+.design-preview .design-frame-content h3 {
+  margin: 0 !important;
+  font-family: "DM Serif Display", Georgia, serif !important;
+  font-size: clamp(32px, 4.2vw, 62px) !important;
+  line-height: .9 !important;
+  font-weight: 400 !important;
+  letter-spacing: -.045em !important;
+  color: #fff !important;
+}
+
+.design-preview .design-frame-content h3 em {
+  font-style: italic !important;
+  font-weight: 400 !important;
+}
+
+.design-preview .design-frame-content p {
+  max-width: 360px !important;
+  margin: 16px 0 0 !important;
+  font-size: 9px !important;
+  line-height: 1.65 !important;
+  color: rgba(255,255,255,.72) !important;
+}
+
+.design-preview .design-frame-content span {
+  display: inline-flex !important;
+  margin-top: 17px !important;
+  font-size: 7px !important;
+  letter-spacing: .16em !important;
+  font-weight: 700 !important;
+  color: #fff !important;
+}
+
+.design-preview .design-frame-brand {
+  position: absolute !important;
+  z-index: 2 !important;
+  top: 7% !important;
+  right: 6% !important;
+  font-size: 11px !important;
+  letter-spacing: .18em !important;
+  font-weight: 700 !important;
+  color: #fff !important;
+}
+
+.design-preview .design-frame-meta {
+  position: absolute !important;
+  z-index: 2 !important;
+  right: 6% !important;
+  bottom: 7% !important;
+  writing-mode: vertical-rl !important;
+  transform: rotate(180deg) !important;
+  font-size: 7px !important;
+  letter-spacing: .16em !important;
+  color: rgba(255,255,255,.7) !important;
+}
+
+.design-card:hover .design-frame-hero-image {
+  transform: scale(1.06) !important;
+}
+
+@media (max-width: 700px) {
+  .design-preview .design-browser-screen-frame {
+    min-height: 250px !important;
+  }
+
+  .design-preview .design-frame-content {
+    width: 80% !important;
+  }
+
+  .design-preview .design-frame-content h3 {
+    font-size: 36px !important;
+  }
+
+  .design-preview .design-frame-content p {
+    max-width: 260px !important;
+    font-size: 8px !important;
+  }
+
+  .design-preview .design-frame-meta {
+    display: none !important;
+  }
+}
+
+
+/* FRAME ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â SELECTED WORK VISUAL */
+.project-photo .frame-mini-site {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 420px;
+  overflow: hidden;
+  background: #111;
+  color: #fff;
+  isolation: isolate;
+}
+
+.project-photo .frame-mini-image {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background-image: url("https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2400&q=90");
+  background-size: cover;
+  background-position: center;
+  transform: scale(1.02);
+  transition: transform 1.2s cubic-bezier(.16,1,.3,1);
+}
+
+.project-photo .frame-mini-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(8,8,8,.84) 0%,
+      rgba(8,8,8,.48) 48%,
+      rgba(8,8,8,.12) 100%
+    ),
+    linear-gradient(
+      0deg,
+      rgba(8,8,8,.82) 0%,
+      rgba(8,8,8,.08) 58%,
+      rgba(8,8,8,.28) 100%
+    );
+  pointer-events: none;
+}
+
+.project-photo .frame-mini-top {
+  position: absolute;
+  z-index: 2;
+  top: 28px;
+  left: 32px;
+  right: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 8px;
+  letter-spacing: .2em;
+  font-weight: 600;
+}
+
+.project-photo .frame-mini-top span:last-child {
+  font-size: 7px;
+  font-weight: 500;
+  color: rgba(255,255,255,.68);
+}
+
+.project-photo .frame-mini-copy {
+  position: absolute;
+  z-index: 2;
+  left: 32px;
+  top: 50%;
+  width: min(58%, 430px);
+  transform: translateY(-50%);
+}
+
+.project-photo .frame-mini-copy small {
+  display: block;
+  margin-bottom: 16px;
+  font-size: 8px;
+  letter-spacing: .22em;
+  font-weight: 600;
+  color: rgba(255,255,255,.72);
+}
+
+.project-photo .frame-mini-copy h3 {
+  margin: 0;
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: clamp(42px, 5vw, 72px);
+  line-height: .88;
+  font-weight: 400;
+  letter-spacing: -.045em;
+  color: #fff;
+}
+
+.project-photo .frame-mini-copy h3 em {
+  font-style: italic;
+  font-weight: 400;
+}
+
+.project-photo .frame-mini-copy p {
+  max-width: 330px;
+  margin: 20px 0 0;
+  font-size: 9px;
+  line-height: 1.7;
+  color: rgba(255,255,255,.72);
+}
+
+.project-photo .frame-mini-copy > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+  font-size: 7px;
+  letter-spacing: .17em;
+  font-weight: 700;
+  color: #fff;
+}
+
+.project-photo .frame-mini-copy > span b {
+  font-size: 11px;
+  font-weight: 400;
+}
+
+.project-photo .frame-mini-bottom {
+  position: absolute;
+  z-index: 2;
+  left: 32px;
+  right: 32px;
+  bottom: 26px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  font-size: 7px;
+  letter-spacing: .16em;
+  color: rgba(255,255,255,.66);
+}
+
+.project-photo:hover .frame-mini-image {
+  transform: scale(1.07);
+}
+
+@media (max-width: 700px) {
+  .project-photo .frame-mini-site {
+    min-height: 320px;
+  }
+
+  .project-photo .frame-mini-top {
+    top: 20px;
+    left: 22px;
+    right: 22px;
+  }
+
+  .project-photo .frame-mini-copy {
+    left: 22px;
+    width: 78%;
+  }
+
+  .project-photo .frame-mini-copy h3 {
+    font-size: 42px;
+  }
+
+  .project-photo .frame-mini-copy p {
+    max-width: 250px;
+    font-size: 8px;
+  }
+
+  .project-photo .frame-mini-bottom {
+    left: 22px;
+    right: 22px;
+    bottom: 20px;
+  }
+}
+
+/* =========================================================
+   FRAME ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â FINAL DESIGN SHOWROOM CARD OVERRIDE
+   ========================================================= */
+
+.design-preview-02 {
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+.design-preview-02 .design-browser {
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+.design-preview-02 .design-browser-screen-frame {
+  position: absolute !important;
+  inset: 34px 0 0 0 !important;
+  width: 100% !important;
+  height: calc(100% - 34px) !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: block !important;
+  overflow: hidden !important;
+  background: #111 !important;
+  color: #fff !important;
+}
+
+.design-preview-02 .design-frame-hero-image {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  display: block !important;
+  background-image: url("https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2400&q=90") !important;
+  background-size: cover !important;
+  background-position: center center !important;
+  background-repeat: no-repeat !important;
+  transform: scale(1.01) !important;
+  z-index: 0 !important;
+}
+
+.design-preview-02 .design-frame-overlay {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  display: block !important;
+  z-index: 1 !important;
+  pointer-events: none !important;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(7,7,7,.88) 0%,
+      rgba(7,7,7,.52) 42%,
+      rgba(7,7,7,.08) 100%
+    ),
+    linear-gradient(
+      0deg,
+      rgba(7,7,7,.76) 0%,
+      rgba(7,7,7,.06) 62%,
+      rgba(7,7,7,.22) 100%
+    ) !important;
+}
+
+.design-preview-02 .design-frame-content {
+  position: absolute !important;
+  left: 7% !important;
+  top: 50% !important;
+  width: 72% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: block !important;
+  transform: translateY(-50%) !important;
+  z-index: 3 !important;
+}
+
+.design-preview-02 .design-frame-content small {
+  display: block !important;
+  margin: 0 0 12px !important;
+  color: rgba(255,255,255,.72) !important;
+  font-size: 8px !important;
+  line-height: 1 !important;
+  letter-spacing: .22em !important;
+  font-weight: 600 !important;
+}
+
+.design-preview-02 .design-frame-content h3 {
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: #fff !important;
+  font-family: "DM Serif Display", Georgia, serif !important;
+  font-size: clamp(36px, 4.8vw, 68px) !important;
+  line-height: .88 !important;
+  font-weight: 400 !important;
+  letter-spacing: -.045em !important;
+}
+
+.design-preview-02 .design-frame-content h3 em {
+  color: #fff !important;
+  font-style: italic !important;
+  font-weight: 400 !important;
+}
+
+.design-preview-02 .design-frame-content p {
+  display: block !important;
+  max-width: 350px !important;
+  margin: 17px 0 0 !important;
+  padding: 0 !important;
+  color: rgba(255,255,255,.72) !important;
+  font-size: 9px !important;
+  line-height: 1.65 !important;
+}
+
+.design-preview-02 .design-frame-content span {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  margin: 17px 0 0 !important;
+  color: #fff !important;
+  font-size: 7px !important;
+  line-height: 1 !important;
+  letter-spacing: .16em !important;
+  font-weight: 700 !important;
+}
+
+.design-preview-02 .design-frame-content span b {
+  font-size: 10px !important;
+  font-weight: 400 !important;
+}
+
+.design-preview-02 .design-frame-brand {
+  position: absolute !important;
+  top: 7% !important;
+  right: 6% !important;
+  z-index: 3 !important;
+  color: #fff !important;
+  font-size: 11px !important;
+  line-height: 1 !important;
+  letter-spacing: .18em !important;
+  font-weight: 700 !important;
+}
+
+.design-preview-02 .design-frame-meta {
+  position: absolute !important;
+  right: 5% !important;
+  bottom: 7% !important;
+  z-index: 3 !important;
+  color: rgba(255,255,255,.68) !important;
+  font-size: 7px !important;
+  line-height: 1 !important;
+  letter-spacing: .15em !important;
+  writing-mode: vertical-rl !important;
+  transform: rotate(180deg) !important;
+}
+
+.design-card:hover .design-preview-02 .design-frame-hero-image {
+  transform: scale(1.06) !important;
+}
+
+@media (max-width: 700px) {
+  .design-preview-02 .design-browser-screen-frame {
+    inset: 34px 0 0 0 !important;
+    height: calc(100% - 34px) !important;
+  }
+
+  .design-preview-02 .design-frame-content {
+    left: 7% !important;
+    width: 80% !important;
+  }
+
+  .design-preview-02 .design-frame-content h3 {
+    font-size: 36px !important;
+  }
+
+  .design-preview-02 .design-frame-content p {
+    max-width: 260px !important;
+    font-size: 8px !important;
+  }
+
+  .design-preview-02 .design-frame-meta {
+    display: none !important;
+  }
+}
+
+/* =========================================================
+   FRAME ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â FINAL VISUAL CARD FIX V2
+   ========================================================= */
+
+.design-preview-02 {
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+.design-preview-02 .design-browser {
+  position: relative !important;
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 0 !important;
+  overflow: hidden !important;
+}
+
+.design-preview-02 .design-browser-screen-frame {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: block !important;
+  overflow: hidden !important;
+  background: #111 !important;
+  color: #fff !important;
+  z-index: 5 !important;
+}
+
+.design-preview-02 .design-frame-hero-image {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 0 !important;
+  display: block !important;
+  background-image: url("https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2400&q=90") !important;
+  background-size: cover !important;
+  background-position: center center !important;
+  background-repeat: no-repeat !important;
+  transform: scale(1.01) !important;
+  z-index: 0 !important;
+}
+
+.design-preview-02 .design-frame-overlay {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  display: block !important;
+  z-index: 1 !important;
+  pointer-events: none !important;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(7,7,7,.88) 0%,
+      rgba(7,7,7,.52) 44%,
+      rgba(7,7,7,.08) 100%
+    ),
+    linear-gradient(
+      0deg,
+      rgba(7,7,7,.78) 0%,
+      rgba(7,7,7,.08) 65%,
+      rgba(7,7,7,.24) 100%
+    ) !important;
+}
+
+.design-preview-02 .design-frame-content {
+  position: absolute !important;
+  left: 7% !important;
+  top: 50% !important;
+  width: 72% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: block !important;
+  transform: translateY(-50%) !important;
+  z-index: 10 !important;
+}
+
+.design-preview-02 .design-frame-content small {
+  display: block !important;
+  margin: 0 0 10px !important;
+  color: rgba(255,255,255,.74) !important;
+  font-size: 8px !important;
+  line-height: 1 !important;
+  letter-spacing: .2em !important;
+  font-weight: 600 !important;
+}
+
+.design-preview-02 .design-frame-content h3 {
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: #fff !important;
+  font-family: "DM Serif Display", Georgia, serif !important;
+  font-size: clamp(38px, 5vw, 70px) !important;
+  line-height: .9 !important;
+  font-weight: 400 !important;
+  letter-spacing: -.045em !important;
+}
+
+.design-preview-02 .design-frame-content h3 em {
+  color: #fff !important;
+  font-style: italic !important;
+  font-weight: 400 !important;
+}
+
+.design-preview-02 .design-frame-content p {
+  display: block !important;
+  max-width: 330px !important;
+  margin: 15px 0 0 !important;
+  padding: 0 !important;
+  color: rgba(255,255,255,.72) !important;
+  font-size: 9px !important;
+  line-height: 1.55 !important;
+}
+
+.design-preview-02 .design-frame-content span {
+  display: inline-flex !important;
+  margin-top: 16px !important;
+  color: #fff !important;
+  font-size: 7px !important;
+  line-height: 1 !important;
+  letter-spacing: .16em !important;
+  font-weight: 700 !important;
+}
+
+.design-preview-02 .design-frame-brand {
+  position: absolute !important;
+  top: 7% !important;
+  right: 6% !important;
+  z-index: 10 !important;
+  color: #fff !important;
+  font-size: 11px !important;
+  line-height: 1 !important;
+  letter-spacing: .18em !important;
+  font-weight: 700 !important;
+}
+
+.design-preview-02 .design-frame-meta {
+  position: absolute !important;
+  right: 5% !important;
+  bottom: 7% !important;
+  z-index: 10 !important;
+  color: rgba(255,255,255,.7) !important;
+  font-size: 7px !important;
+  line-height: 1 !important;
+  letter-spacing: .15em !important;
+  writing-mode: vertical-rl !important;
+  transform: rotate(180deg) !important;
+}
+
+.design-preview-02 .design-browser-bar {
+  position: relative !important;
+  z-index: 20 !important;
+}
+
+.design-card:hover .design-preview-02 .design-frame-hero-image {
+  transform: scale(1.06) !important;
+}
+
+@media (max-width: 700px) {
+  .design-preview-02 .design-frame-content {
+    left: 7% !important;
+    width: 82% !important;
+  }
+
+  .design-preview-02 .design-frame-content h3 {
+    font-size: 36px !important;
+  }
+
+  .design-preview-02 .design-frame-content p {
+    max-width: 250px !important;
+    font-size: 8px !important;
+  }
+
+  .design-preview-02 .design-frame-meta {
+    display: none !important;
+  }
+}
+
+/* HOME SHOWCASE ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â FRAME REAL IMAGE */
+
+.showcase-photo .design-screen {
+  position: relative;
+  overflow: hidden;
+
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(5, 5, 5, 0.78),
+      rgba(5, 5, 5, 0.28)
+    ),
+    linear-gradient(
+      0deg,
+      rgba(5, 5, 5, 0.65),
+      rgba(5, 5, 5, 0.08)
+    ),
+    url("https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2400&q=90");
+
+  background-size: cover;
+  background-position: center;
+}
+
+.showcase-photo .design-screen > small,
+.showcase-photo .design-screen > h3,
+.showcase-photo .design-screen > span {
+  position: relative;
+  z-index: 2;
+}
+
+.showcase-photo .design-screen h3 {
+  color: #fff;
+}
+
+.showcase-photo .design-screen small,
+.showcase-photo .design-screen > span {
+  color: rgba(255, 255, 255, 0.82);
+}
+/* HERO DESIGN SHOWCASE */
+
+.frame-hero-preview {
+  position: relative;
+  overflow: hidden;
+  min-height: 100%;
+  background: #111;
+  color: #fff;
+}
+
+.frame-hero-image {
+  position: absolute;
+  inset: 0;
+  background-image: url("https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2400&q=90");
+  background-size: cover;
+  background-position: center;
+  transform: scale(1.02);
+}
+
+.frame-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(0,0,0,.82), rgba(0,0,0,.18)),
+    linear-gradient(0deg, rgba(0,0,0,.7), rgba(0,0,0,.05));
+}
+
+.frame-hero-top,
+.frame-hero-content,
+.frame-hero-footer {
+  position: absolute;
+  z-index: 2;
+}
+
+.frame-hero-top {
+  top: 22px;
+  left: 24px;
+  right: 24px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  font-size: 7px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+
+.frame-hero-top span {
+  opacity: .65;
+}
+
+.frame-hero-content {
+  left: 24px;
+  bottom: 28px;
+  max-width: 78%;
+}
+
+.frame-hero-content small {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 7px;
+  letter-spacing: .18em;
+  opacity: .7;
+}
+
+.frame-hero-content h2 {
+  margin: 0;
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: clamp(28px, 3.2vw, 48px);
+  line-height: .9;
+  font-weight: 400;
+  letter-spacing: -.04em;
+}
+
+.frame-hero-content h2 em {
+  font-style: italic;
+}
+
+.frame-hero-content > span {
+  display: block;
+  margin-top: 10px;
+  font-size: 6px;
+  letter-spacing: .16em;
+  opacity: .75;
+}
+
+.frame-hero-footer {
+  right: 24px;
+  bottom: 22px;
+  font-size: 7px;
+  letter-spacing: .15em;
+  opacity: .7;
+}
+
+
+
+/* HERO - EMBER & OAK */
+
+.ember-hero-preview {
+  position: relative;
+  overflow: hidden;
+  min-height: 100%;
+  background: #111;
+  color: #fff;
+}
+
+.ember-hero-image {
+  position: absolute;
+  inset: 0;
+  background-image: url("https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=2400&q=90");
+  background-size: cover;
+  background-position: center;
+  transform: scale(1.02);
+}
+
+.ember-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(8,8,8,.84), rgba(8,8,8,.22)),
+    linear-gradient(0deg, rgba(8,8,8,.72), rgba(8,8,8,.08));
+}
+
+.ember-hero-top,
+.ember-hero-content,
+.ember-hero-footer {
+  position: absolute;
+  z-index: 2;
+}
+@media (min-width: 900px) {
+  .hero-visual .ember-hero-preview {
+    aspect-ratio: 1.28;
+    height: auto;
+    min-height: 0;
+  }
+
+  .hero-visual .ember-hero-content {
+    bottom: 20px;
+  }
+}
+
+.ember-hero-top {
+  top: 22px;
+  left: 24px;
+  right: 24px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  font-size: 7px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+
+.ember-hero-top span {
+  opacity: .65;
+}
+
+.ember-hero-content {
+  left: 24px;
+  bottom: 20px;
+  max-width: 82%;
+}
+
+.ember-hero-content small {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 7px;
+  letter-spacing: .18em;
+  opacity: .7;
+}
+
+.ember-hero-content h2 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(28px, 3.2vw, 48px);
+  line-height: .9;
+  font-weight: 400;
+  letter-spacing: -.04em;
+}
+
+.ember-hero-content h2 em {
+  font-style: italic;
+}
+
+.ember-hero-content > span {
+  display: block;
+  margin-top: 10px;
+  font-size: 6px;
+  letter-spacing: .16em;
+  opacity: .75;
+}
+
+.ember-hero-footer {
+  right: 24px;
+  bottom: 22px;
+  display: flex;
+  gap: 18px;
+  font-size: 7px;
+  letter-spacing: .15em;
+  opacity: .7;
+}
+
+/* JVS MOBILE NAV LINKS */
+@media (max-width: 900px) {
+  .navbar {
+    display: flex;
+    align-items: center;
+  }
+
+  .nav-links {
+    display: flex !important;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .nav-links a {
+    font-size: 0.68rem;
+    white-space: nowrap;
+  }
+
+  .mobile-menu-toggle {
+    display: none !important;
+  }
+
+  .mobile-menu {
+    display: none !important;
+  }
+}
+
+@media (max-width: 560px) {
+  .nav-links {
+    gap: 9px;
+  }
+
+  .nav-links a {
+    font-size: 0.58rem;
+  }
+
+  .nav-cta {
+    padding: 9px 10px;
+    font-size: 0.58rem;
+    white-space: nowrap;
   }
 }

@@ -222,45 +222,51 @@ export default function Hero() {
                 <i />
               </div>
 
-              <span>thehavenhotel.com</span>
+              <span>jvs.studio / designs</span>
 
               <div className="browser-menu">&#8226;&#8226;&#8226;</div>
             </div>
 
-            <div className="website-preview">
-              <div className="preview-top">
-                <strong>THE HAVEN</strong>
+            <div className="website-preview transformation-preview">
+              <div className="transform-header">
+                <span>JVS / DIGITAL TRANSFORMATION</span>
+                <span>2026</span>
+              </div>
 
-                <div>
-                  <span>STAY</span>
-                  <span>EXPERIENCE</span>
-                  <span>CONTACT</span>
+              <div className="transform-stage">
+                <div className="transform-panel transform-before">
+                  <small>01 / BEFORE</small>
+                  <div className="transform-site">
+                    <span className="transform-mini-logo">LOCAL BUSINESS</span>
+                    <div className="transform-old-title">Your business.<br />Online.</div>
+                    <div className="transform-old-line" />
+                    <div className="transform-old-line short" />
+                    <div className="transform-old-button">CONTACT</div>
+                  </div>
+                </div>
+
+                <div className="transform-arrow">&#8594;</div>
+
+                <div className="transform-panel transform-after">
+                  <small>02 / AFTER</small>
+                  <div className="transform-site">
+                    <div className="transform-new-title">Built to<br /><em>stand out.</em></div>
+                    <div className="transform-new-meta">DESIGN / MOTION / EXPERIENCE</div>
+                    <div className="transform-new-button">EXPLORE</div>
+                  </div>
                 </div>
               </div>
 
-              <div className="preview-content">
-                <p>LUXURY HOTEL</p>
-
-                <h2>
-                  Stay somewhere
-                  <br />
-                  unforgettable.
-                </h2>
-
-                <button>Explore The Haven &#8599;</button>
-              </div>
-
-              <div className="preview-footer">
-                <span>EST. 1998</span>
-                <span>GOA - INDIA</span>
+              <div className="transform-footer">
+                <span>STRATEGY</span>
+                <span>DESIGN</span>
+                <span>DEVELOPMENT</span>
+                <span>LAUNCH</span>
               </div>
             </div>
           </div>
 
-          <div className="floating-card card-one">
-            <span>01</span>
-            <strong>DESIGN</strong>
-          </div>
+            
 
           <div className="floating-card card-two">
             <strong>100%</strong>

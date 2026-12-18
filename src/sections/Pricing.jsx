@@ -227,7 +227,7 @@ export default function Pricing() {
         </p>
 
         <Link to="/contact">
-          Let's talk <span>â†—</span>
+          Let&apos;s talk <span>&#8599;</span>
         </Link>
       </div>
 

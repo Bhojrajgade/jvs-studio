@@ -10,28 +10,28 @@ const designs = [
     category: "HOSPITALITY",
     title: "THE HAVEN",
     type: "showcase-hotel",
-    price: "FROM ₹14,999",
+    price: "FROM &#8377;14,999",
   },
   {
     number: "02",
     category: "CREATIVE",
     title: "FRAME",
     type: "showcase-photo",
-    price: "FROM ₹9,999",
+    price: "FROM &#8377;9,999",
   },
   {
     number: "03",
     category: "RESTAURANT",
-    title: "NOIR",
+    title: "EMBER & OAK",
     type: "showcase-restaurant",
-    price: "FROM ₹12,999",
+    price: "FROM &#8377;12,999",
   },
   {
     number: "04",
     category: "BUSINESS",
     title: "NORTH",
     type: "showcase-business",
-    price: "FROM ₹14,999",
+    price: "FROM &#8377;14,999",
   },
 ];
 
@@ -51,15 +51,34 @@ function DesignPreview({ type }) {
 
         <div className="design-screen">
           {type === "showcase-hotel" && (
-            <>
-              <small>THE HAVEN</small>
-              <h3>
-                Stay somewhere
-                <br />
-                unforgettable.
-              </h3>
-              <span>GOA · INDIA</span>
-            </>
+            <div className="hotel-mini-site">
+              <div className="hotel-mini-image">
+                <div className="hotel-mini-image-overlay" />
+                <span className="hotel-mini-location">THE HAVEN / NAGPUR</span>
+              </div>
+
+              <div className="hotel-mini-copy">
+                <small>A QUIET PLACE TO ARRIVE</small>
+                <h3>
+                  Stay
+                  <br />
+                  <em>slowly.</em>
+                </h3>
+                <p>
+                  Modern hospitality shaped around calm architecture,
+                  warm materials, and considered service.
+                </p>
+
+                <span className="hotel-mini-action">
+                  DISCOVER THE HAVEN <b>&#8594;</b>
+                </span>
+              </div>
+
+              <div className="hotel-mini-footer">
+                <span>PRIVATE STAY</span>
+                <span>MODERN HOSPITALITY</span>
+              </div>
+            </div>
           )}
 
           {type === "showcase-photo" && (
@@ -75,16 +94,41 @@ function DesignPreview({ type }) {
           )}
 
           {type === "showcase-restaurant" && (
-            <>
-              <small>NOIR</small>
-              <h3>
-                THE ART
-                <br />
-                OF DINING.
-              </h3>
-              <span>DINNER · 7PM</span>
-            </>
-          )}
+  <div className="restaurant-mini-site">
+    <div className="restaurant-mini-nav">
+      <strong>EMBER &amp; OAK</strong>
+      <div>
+        <span>MENU</span>
+        <span>STORY</span>
+        <span>RESERVE</span>
+      </div>
+    </div>
+
+    <div className="restaurant-mini-hero">
+      <small>MODERN DINING / NAGPUR</small>
+
+      <h3>
+        Taste
+        <br />
+        <em>with intent.</em>
+      </h3>
+
+      <p>
+        A contemporary dining experience built around fire,
+        seasonal ingredients, and unforgettable evenings.
+      </p>
+
+      <span className="restaurant-mini-cta">
+        RESERVE A TABLE <b>&#8599;</b>
+      </span>
+    </div>
+
+    <div className="restaurant-mini-footer">
+      <span>OPEN FIRE KITCHEN</span>
+      <span>EMBER &amp; OAK</span>
+    </div>
+  </div>
+)}
 
           {type === "showcase-business" && (
             <>
@@ -92,9 +136,9 @@ function DesignPreview({ type }) {
               <h3>
                 Built for
                 <br />
-                what’s next.
+                what&apos;s next.
               </h3>
-              <span>STRATEGY · DESIGN · GROWTH</span>
+              <span>STRATEGY &#183; DESIGN &#183; GROWTH</span>
             </>
           )}
         </div>
@@ -216,7 +260,7 @@ export default function DesignShowcase() {
             Pick a starting point and we customise it around your brand.
           </p>
 
-          <span>04 DESIGNS / 2026</span>
+          <span>03 DESIGNS / 2026</span>
         </div>
       </div>
 
@@ -236,9 +280,7 @@ export default function DesignShowcase() {
                 <span>{design.price}</span>
               </div>
 
-              <button>
-                View design <span>↗</span>
-              </button>
+              <button onClick={() => design.type === "showcase-hotel" ? (window.location.href = "/designs/the-haven") : design.type === "showcase-restaurant" ? (window.location.href = "/designs/ember-oak") : undefined}>View design <span>&#8599;</span></button>
             </div>
           </article>
         ))}
@@ -251,3 +293,4 @@ export default function DesignShowcase() {
     </section>
   );
 }
+
